@@ -1,0 +1,85 @@
+name: Transcription
+
+# Transcrit les épisodes manquants avec Whisper. Le code et les textes restent dans le dépôt privé.
+# Les journaux de cette Action sont publics : n'y afficher que des identifiants d'épisodes.
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: Nombre d'épisodes
+        default: "10"
+
+permissions: {}
+
+concurrency:
+  group: transcription
+
+env:
+  DEPOT: kevengodet/librairie-eco
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      episodes: ${{ steps.liste.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: ${{ env.DEPOT }}
+          token: ${{ secrets.PRIVE_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - id: liste
+        env:
+          NOMBRE: ${{ inputs.nombre || '10' }}
+        run: |
+          episodes=$(python -m librairie.flux transcrire "$NOMBRE")
+          echo "episodes=$episodes" | tee -a "$GITHUB_OUTPUT"
+
+  transcrire:
+    needs: liste
+    if: needs.liste.outputs.episodes != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        episode: ${{ fromJSON(needs.liste.outputs.episodes) }}
+    env:
+      EPISODE: ${{ matrix.episode }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: ${{ env.DEPOT }}
+          token: ${{ secrets.PRIVE_TOKEN }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Installer les outils
+        run: |
+          pip install -q -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -qq -y ffmpeg > /dev/null
+      - uses: actions/cache@v5
+        with:
+          path: modeles-audio
+          key: whisper-large-v3-turbo
+      - name: Transcrire
+        run: python -m librairie transcrire "$EPISODE" --minutes 40
+      - name: Déposer le texte dans le dépôt privé
+        run: |
+          git add -A data/transcriptions
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Transcription du $EPISODE"
+          for essai in 1 2 3 4 5 6; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done
+          exit 1
