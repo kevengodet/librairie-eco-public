@@ -118,9 +118,10 @@ button.lien:hover { background: none; color: var(--encre); }
 .fiche-couv .bouton { display: block; text-align: center; margin-top: 1rem; }
 .sous-titre { font-size: 1.1rem; color: var(--doux); margin: 0 0 .75rem; }
 .auteurs { font: 1.3rem var(--titres); margin: 0 0 1rem; }
-.refs { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin: 1rem 0 0; }
+.refs { margin: 1.5rem 0 0; }
+.refs > div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--trait); padding: .45rem 0; }
 .refs dt { color: var(--doux); font-size: .85rem; }
-.refs dd { margin: 0; }
+.refs dd { margin: 0; text-align: right; }
 .achat { background: var(--doux-fond); padding: 1.25rem 1.5rem; }
 .prix { font: 700 1.9rem/1.2 var(--titres); margin: 0 0 .9rem; }
 .prix small { font: 400 .9rem var(--corps); color: var(--doux); }
