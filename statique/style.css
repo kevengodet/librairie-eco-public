@@ -154,3 +154,12 @@ button.lien:hover { background: none; color: var(--encre); }
   .invite { grid-template-columns: 7rem 1fr; }
   .visages .portrait { width: 3.75rem; height: 3.75rem; }
 }
+
+/* Les boutons-texte gardent leur casse. */
+.chapitres button, button.lien, .actions button { text-transform: none; letter-spacing: normal; }
+@media (max-width: 32rem) {
+  .invite { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; }
+  .visuels { width: 10rem; }
+}
+.chapitres .sous-chapitres { max-height: none; overflow: visible; }
+.sous-chapitres button { font-size: .82rem; color: var(--doux); padding-block: .25rem; border-top: 0; padding-left: 1.75rem; }
