@@ -28,7 +28,6 @@ main section { margin-top: 2.5rem; }
 .evitement:focus { left: 1rem; top: 1rem; background: var(--fond); padding: .5rem 1rem; z-index: 2; }
 
 .bandeau { border-bottom: 1px solid var(--trait); }
-.annonce { margin: 0; background: var(--nuit); color: #d6d5da; font-size: .8rem; text-align: center; padding: .45rem 1rem; }
 .entete { display: flex; flex-wrap: wrap; gap: .25rem 2rem; align-items: center; justify-content: space-between; padding-block: 1.1rem; }
 .marque { font: 400 1.15rem var(--titres); text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
 .marque strong { color: var(--accent); }
@@ -64,7 +63,7 @@ main .une { margin-top: 0; background: linear-gradient(120deg, #fbefec, #f6f3ee)
 .invite h2 a, .rangee h3 a, .programme h3 a { text-decoration: none; }
 .invite-texte { margin: 0; font-size: .98rem; }
 
-.portrait { display: block; flex: none; width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
+.portrait { display: block; flex: none; width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; }
 .initiales { display: grid; place-items: center; background: var(--nuit); color: #fff; font: 1.25rem var(--titres); }
 
 .recherche { margin: 2rem auto 0; max-width: 36rem; }
@@ -130,14 +129,24 @@ button.lien:hover { background: none; color: var(--encre); }
 .signature { display: block; text-align: right; font: italic 1rem Georgia, serif; color: var(--doux); }
 .signature::before { content: "— "; }
 
-.verdicts { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: .25rem 0; }
-.verdicts li, .pastille { border-radius: 99px; padding: .15rem .8rem; font-size: .85rem; font-weight: 700; white-space: nowrap; }
-.avis-aime { background: #dcf1e2; color: #14592c; }
-.avis-mitige { background: #fdeccb; color: #6d4700; }
-.avis-naime_pas { background: #fbdcd7; color: #8c1d10; }
-.avis-aime::before { content: "👍 "; }
-.avis-mitige::before { content: "🤔 "; }
-.avis-naime_pas::before { content: "👎 "; }
+/* Note sur 5 : la couleur du fond dit la même chose que le chiffre. */
+.note5 { display: inline-block; min-width: 3rem; border-radius: 6px; padding: .1rem .55rem; font: 700 1rem/1.5 var(--titres); text-align: center; color: #fff; white-space: nowrap; }
+.note5 small { font-size: .7em; font-weight: 400; margin-left: .05em; }
+.note-1 { background: #a4161a; }
+.note-2 { background: #c2500e; }
+.note-3 { background: #f2c12e; color: #2b2100; }
+.note-4 { background: #4f7f1f; }
+.note-5 { background: #14703c; }
+.moyenne { display: flex; align-items: center; gap: .7rem; margin: .25rem 0 0; }
+.moyenne .note5 { font-size: 1.3rem; }
+.carte .note5 { margin-top: .35rem; font-size: .85rem; }
+.avis-court { display: flex; align-items: center; gap: .6rem; margin: .35rem 0 0; }
+.info { position: relative; cursor: help; text-decoration: underline dotted; }
+.info:hover::after, .info:focus::after { content: attr(data-info); position: absolute; left: 0; bottom: 130%; white-space: nowrap; background: var(--nuit); color: #fff; font-size: .8rem; padding: .3rem .6rem; border-radius: 4px; }
+.tete-critique { display: flex; align-items: center; justify-content: center; gap: 1.5rem; margin: 1rem 0 2.5rem; }
+.tete-critique .portrait { width: 7rem; height: 7rem; }
+.tete-critique h1, .tete-critique p { margin: 0; }
+.programme blockquote { margin: .4rem 0; font: italic 1.02rem/1.5 Georgia, serif; }
 .avis { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; border-bottom: 1px solid var(--trait); padding: 1.25rem 0; }
 .avis header { display: flex; flex-wrap: wrap; gap: .25rem .9rem; align-items: center; }
 .avis h3 { margin: 0; }
