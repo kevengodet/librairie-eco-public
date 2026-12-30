@@ -120,6 +120,12 @@ button.lien:hover { background: none; color: var(--ink); }
 .refs > div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding: .45rem 0; }
 .refs dt { color: var(--soft); font-size: .85rem; }
 .refs dd { margin: 0; text-align: right; }
+.editions { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1.75rem 1.25rem; }
+.editions li { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; font-size: .9rem; }
+.editions .cover { height: 12rem; width: 8rem; object-fit: contain; object-position: bottom; }
+.editions strong { margin-top: .5rem; }
+.editions span { color: var(--soft); }
+.editions .button { margin-top: .25rem; }
 .purchase { background: var(--soft-bg); padding: 1.25rem 1.5rem; }
 .price { font: 700 1.9rem/1.2 var(--headings); margin: 0 0 .9rem; }
 .price small { font: 400 .9rem var(--body); color: var(--soft); }
