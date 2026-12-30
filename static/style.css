@@ -127,13 +127,16 @@ button.lien:hover { background: none; color: var(--ink); }
 .signature { display: block; text-align: right; font: italic 1rem Georgia, serif; color: var(--soft); }
 .signature::before { content: "— "; }
 
-/* What a reviewer thought: a drawn face, its tint saying the same as its mouth. */
+/* What a reviewer thought: an owl, its pose and its tint saying the same. */
 .opinion { display: inline-block; vertical-align: middle; line-height: 0; }
-.opinion svg { width: 1rem; height: 1rem; fill: none; stroke: #1d1d1b; stroke-width: 2.2; stroke-linecap: round; }
-.opinion .eye { fill: #1d1d1b; stroke: none; }
-.opinion-dislike .head { fill: #f4b4a8; }
-.opinion-neutral .head { fill: #f7de98; }
-.opinion-like .head { fill: #b9dfa8; }
+.opinion svg { width: 1rem; height: 1rem; fill: none; stroke: #1d1d1b; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.opinion .white { fill: #fff; }
+.opinion .pupil { fill: #1d1d1b; stroke: none; }
+.opinion .beak { fill: #e8871e; }
+.opinion .brow { stroke-width: 3.8; }
+.opinion-dislike .body { fill: #f4b4a8; }
+.opinion-neutral .body { fill: #f7de98; }
+.opinion-like .body { fill: #b9dfa8; }
 .card .opinion { margin-top: .35rem; }
 .card .opinion svg { width: .8rem; height: .8rem; }
 .short-review { display: flex; align-items: center; gap: .6rem; margin: .35rem 0 0; }
