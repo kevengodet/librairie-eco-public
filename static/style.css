@@ -127,15 +127,15 @@ button.lien:hover { background: none; color: var(--ink); }
 .signature { display: block; text-align: right; font: italic 1rem Georgia, serif; color: var(--soft); }
 .signature::before { content: "— "; }
 
-/* Rating out of 5: the background color says the same as the figure. */
-.rating { display: inline-block; min-width: 3rem; border-radius: 6px; padding: .1rem .55rem; font: 700 1rem/1.5 var(--headings); text-align: center; color: #fff; white-space: nowrap; }
-.rating small { font-size: .7em; font-weight: 400; margin-left: .05em; }
-.rating-1 { background: #a4161a; }
-.rating-2 { background: #c2500e; }
-.rating-3 { background: #f2c12e; color: #2b2100; }
-.rating-4 { background: #4f7f1f; }
-.rating-5 { background: #14703c; }
-.card .rating { margin-top: .35rem; font-size: .85rem; }
+/* What a reviewer thought: a drawn face, its tint saying the same as its mouth. */
+.opinion { display: inline-block; vertical-align: middle; line-height: 0; }
+.opinion svg { width: 1rem; height: 1rem; fill: none; stroke: #1d1d1b; stroke-width: 2.2; stroke-linecap: round; }
+.opinion .eye { fill: #1d1d1b; stroke: none; }
+.opinion-dislike .head { fill: #f4b4a8; }
+.opinion-neutral .head { fill: #f7de98; }
+.opinion-like .head { fill: #b9dfa8; }
+.card .opinion { margin-top: .35rem; }
+.card .opinion svg { width: .8rem; height: .8rem; }
 .short-review { display: flex; align-items: center; gap: .6rem; margin: .35rem 0 0; }
 .info { position: relative; cursor: help; text-decoration: underline dotted; }
 .info:hover::after, .info:focus::after { content: attr(data-info); position: absolute; left: 0; bottom: 130%; white-space: nowrap; background: var(--night); color: #fff; font-size: .8rem; padding: .3rem .6rem; border-radius: 4px; }
