@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,47 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>D&#39;or et de jungle</h1>
     <p class="authors">Jean-Christophe Rufin</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 10,00 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>avis : ont aimé</dt><dd><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</dd></div>    </dl>
+
+    <section>
+      <h2>Présentation</h2>
+      <div class="description"><p>&#34;- Une ville ne vous servira pas à grand-chose. Vous serez toujours soumis aux lois, à la fiscalité, aux lobbies. Votre problème, c&#39;est l&#39;État. Aussi bien la Californie que l&#39;État fédéral. Et pour se soustraire à l&#39;État, il faut en avoir un.&#34; Ronald Daume, directeur d&#39;une agence de renseignements privée, prépare un coup d&#39;État. Sa cible ? Le sultanat de Brunei. Ce petit pays d&#39;or (noir) et de jungle serait livré &#34;clefs en main&#34; à un géant du numérique en quête d&#39;un pouvoir sans limites. Ronald réunit alors une équipe détonante : un ancien membre d&#39;Action Directe, une spécialiste queer de géopolitique, deux hackeurs asociaux, un Gitan charmeur et une ex-amante habitée par un irrépressible goût de l&#39;action. Ensemble, ils vont faire basculer Brunei dans le chaos...</p></div>
+      <p class="signature">Folio</p>
+    </section>
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+</span>
+  <div>
+    <strong><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></strong>
+    <a class="where" href="../../emission/2025-02-08/?t=2344">La librairie de l&#39;éco · 8 février 2025</a>
+<details><summary>Citations</summary><blockquote>« C&#39;est un roman, mais un roman qui résonne avec l&#39;actualité dans le contexte actuel. »</blockquote><blockquote>« Et je trouve que c&#39;est un roman. Relisez-le. C&#39;est pas exactement la même histoire, mais ça, ça, ça, ça nous interpelle quand même. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/94aaed48-8048-45e6-9c81-5ceb6ea6d7a8/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=94aaed48-8048-45e6-9c81-5ceb6ea6d7a8&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-02-08T21%3A48%3A31&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+8+f%C3%A9vrier&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2344" data-end="2898" aria-label="Écouter cet avis">▶ 39:04</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">10,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,42 +86,6 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Présentation</h2>
-      <div class="description"><p>&#34;- Une ville ne vous servira pas à grand-chose. Vous serez toujours soumis aux lois, à la fiscalité, aux lobbies. Votre problème, c&#39;est l&#39;État. Aussi bien la Californie que l&#39;État fédéral. Et pour se soustraire à l&#39;État, il faut en avoir un.&#34; Ronald Daume, directeur d&#39;une agence de renseignements privée, prépare un coup d&#39;État. Sa cible ? Le sultanat de Brunei. Ce petit pays d&#39;or (noir) et de jungle serait livré &#34;clefs en main&#34; à un géant du numérique en quête d&#39;un pouvoir sans limites. Ronald réunit alors une équipe détonante : un ancien membre d&#39;Action Directe, une spécialiste queer de géopolitique, deux hackeurs asociaux, un Gitan charmeur et une ex-amante habitée par un irrépressible goût de l&#39;action. Ensemble, ils vont faire basculer Brunei dans le chaos...</p></div>
-      <p class="signature">Folio</p>
-    </section>
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <span class="portrait initials" aria-hidden="true">FS</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></h3>
-<span class="opinion opinion-like" title="Aimé">
-  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
-    <circle class="head" cx="16" cy="16" r="14.5"/>
-    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
-    <path d="M9.5 19.5q6.5 7.5 13 0"/>
-  </svg>
-</span>
-          </header>
-<blockquote>« C&#39;est un roman, mais un roman qui résonne avec l&#39;actualité dans le contexte actuel. »</blockquote><blockquote>« Et je trouve que c&#39;est un roman. Relisez-le. C&#39;est pas exactement la même histoire, mais ça, ça, ça, ça nous interpelle quand même. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/94aaed48-8048-45e6-9c81-5ceb6ea6d7a8/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=94aaed48-8048-45e6-9c81-5ceb6ea6d7a8&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-02-08T21%3A48%3A31&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+8+f%C3%A9vrier&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2344" data-end="2898">▶ Écouter cette critique</button>
-            <a href="../../emission/2025-02-08/?t=2344">Voir dans l'émission du 8 février 2025</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-02-08/?t=2314">La librairie de l&#39;éco du 8 février 2025, à 38:34</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <script src="../../static/player.js" defer></script>

@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,26 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>The Euro is in Danger</h1>
     <p class="authors">Didier Cahen</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 29,90 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
+
+
+
+    <section>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 4 octobre 2025</span>
+  </div>
+<a class="button" href="../../emission/2025-10-04/?t=66">▶ 01:06</a></div>
+    </section>
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">29,90 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,23 +65,12 @@
       </ul>
     </section>
 
-
-
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-10-04/?t=66">La librairie de l&#39;éco du 4 octobre 2025, à 01:06</a>
-          <span>Auteur invité</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="the doom loop eswar prasad" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="">
+<li class="card">
   <a href="../../livre/9781541705937/">
     <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>The Doom Loop</span></span>
 </span>
@@ -70,7 +78,7 @@
     <span class="card-author">Eswar Prasad</span>
   </a>
 </li>
-<li class="card" data-search="the race takes off in the next big arenas of competition clarisse magnin" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="">
+<li class="card">
   <a href="../../livre/the-race-takes-off-in-the-next-big-arenas-of-competition/">
     <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>The Race Takes Off in the Next Big Arenas of Competition</span></span>
 </span>
@@ -78,7 +86,7 @@
     <span class="card-author">Clarisse Magnin</span>
   </a>
 </li>
-<li class="card" data-search="scientific freedom the elixir of civilization donald braman stripe press" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="">
+<li class="card">
   <a href="../../livre/scientific-freedom-the-elixir-of-civilization/">
     <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>Scientific Freedom, The Elixir of Civilization</span></span>
 </span>
@@ -86,7 +94,7 @@
     <span class="card-author">Donald Braman</span>
   </a>
 </li>
-<li class="card" data-search="the journey of a successful entrepreneur patrice thiry storylab" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2021">
+<li class="card">
   <a href="../../livre/9782381582405/">
     <span class="frame"><img class="cover" src="../../covers/9782381582405.webp" alt="Couverture de The Journey of a Successful Entrepreneur" loading="lazy">
 </span>

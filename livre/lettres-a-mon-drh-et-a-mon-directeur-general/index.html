@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,31 +37,45 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Lettres à mon DRH et à mon directeur général</h1>
     <p class="authors">Emmanuel Grimaud</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
+
+
+
+    <section>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 31 août 2024</span>
+  </div>
+<a class="button" href="../../emission/2024-08-31/?t=1615">▶ 26:55</a></div>
+    </section>
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <p>L'édition exacte n'a pas été retrouvée. Votre libraire pourra la chercher avec le titre et l'auteur.</p>
     </section>
 
-
-
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2024-08-31/?t=1615">La librairie de l&#39;éco du 31 août 2024, à 26:55</a>
-          <span>Auteur invité</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="l ombre du general jean pierre jouyet albin michel" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2025">
+<li class="card">
+  <a href="../../livre/9782912222428/">
+    <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>Lettres à Jean Paulhan 1944-1963</span></span>
+</span>
+    <span class="card-title">Lettres à Jean Paulhan 1944-1963</span>
+    <span class="card-author">Gaston Chaissac</span>
+<span class="card-price">44,00 €</span>  </a>
+</li>
+<li class="card">
   <a href="../../livre/9782226501974/">
     <span class="frame"><img class="cover" src="../../covers/9782226501974.webp" alt="Couverture de L&#39;Ombre du général" loading="lazy">
 </span>
@@ -67,7 +83,7 @@
     <span class="card-author">Jean-Pierre Jouyet</span>
 <span class="card-price">20,90 €</span>  </a>
 </li>
-<li class="card" data-search="mon boss est nul mais je le soigne gael chatelain berry first" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2025">
+<li class="card">
   <a href="../../livre/9782412096543/">
     <span class="frame"><img class="cover" src="../../covers/9782412096543.webp" alt="Couverture de Mon boss est nul, mais je le soigne" loading="lazy">
 </span>
@@ -75,21 +91,13 @@
     <span class="card-author">Gael Chatelain-Berry</span>
 <span class="card-price">15,95 €</span>  </a>
 </li>
-<li class="card" data-search="la kakistocratie ou le pouvoir des pires isabelle barth ems geodif" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2024">
-  <a href="../../livre/9782376879374/">
-    <span class="frame"><img class="cover" src="../../covers/9782376879374.webp" alt="Couverture de La kakistocratie ou le pouvoir des pires" loading="lazy">
+<li class="card">
+  <a href="../../livre/9782850352447/">
+    <span class="frame"><img class="cover" src="../../covers/9782850352447.webp" alt="Couverture de Mon sans-gêne d&#39;épistolier notoire" loading="lazy">
 </span>
-    <span class="card-title">La kakistocratie ou le pouvoir des pires</span>
-    <span class="card-author">Isabelle Barth</span>
-<span class="card-price">15,00 €</span>  </a>
-</li>
-<li class="card" data-search="l etrange voyage de donald crowhurst ron hall nicholas tomalin jacques mordal arthaud" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2018">
-  <a href="../../livre/9782081421226/">
-    <span class="frame"><img class="cover" src="../../covers/9782081421226.webp" alt="Couverture de L&#39;étrange voyage de Donald Crowhurst" loading="lazy">
-</span>
-    <span class="card-title">L&#39;étrange voyage de Donald Crowhurst</span>
-    <span class="card-author">Ron Hall, Nicholas Tomalin et Jacques Mordal</span>
-<span class="card-price">19,90 €</span>  </a>
+    <span class="card-title">Mon sans-gêne d&#39;épistolier notoire</span>
+    <span class="card-author">Gaston Chaissac et Dominique Brunet</span>
+<span class="card-price">39,00 €</span>  </a>
 </li>
   </ul>
 </section>

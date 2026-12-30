@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,16 +37,12 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Fragments de matières</h1>
     <p class="authors">Nicolas Bawresque, Charles Beck, Estelle Brachianov, Christelle Bory, Sylvie Brunel, Philippe Chalmin, Eric Fotorino, Hubert Védrine et Eric Corsena</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
-    <section class="purchase" aria-labelledby="buy">
-      <h2 id="buy">Acheter ce livre</h2>
-<p class="price">12,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
-        <li><a class="button" href="https://www.leslibraires.fr/livre/9782717873498/" rel="noopener">leslibraires.fr</a></li>
-        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782717873498" rel="noopener">Place des Libraires</a></li>
-      </ul>
-    </section>
+<p><a class="button" href="#buy">Acheter · 12,00 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
 
     <section>
       <h2>Présentation</h2>
@@ -54,20 +52,30 @@
 
 
     <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-06-13/?t=2559">La librairie de l&#39;éco du 13 juin 2026, à 42:39</a>
-          <span>Signalé</span>
-        </li>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Signalé · 13 juin 2026</span>
+  </div>
+<a class="button" href="../../emission/2026-06-13/?t=2559">▶ 42:39</a></div>
+    </section>
+
+    <section class="purchase" aria-labelledby="buy">
+      <h2 id="buy">Acheter ce livre</h2>
+<p class="price">12,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
+        <li><a class="button" href="https://www.leslibraires.fr/livre/9782717873498/" rel="noopener">leslibraires.fr</a></li>
+        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782717873498" rel="noopener">Place des Libraires</a></li>
       </ul>
     </section>
+
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="cyclope les marches mondiaux 2021 chalmin philippe economica" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2021">
+<li class="card">
   <a href="../../livre/9782717872118/">
     <span class="frame"><img class="cover" src="../../covers/9782717872118.webp" alt="Couverture de Cyclope-Les Marches Mondiaux 2021" loading="lazy">
 </span>
@@ -75,7 +83,7 @@
     <span class="card-author">Chalmin Philippe</span>
 <span class="card-price">139,00 €</span>  </a>
 </li>
-<li class="card" data-search="matieres premieres alessandro giraudo va" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2024">
+<li class="card">
   <a href="../../livre/9782360933334/">
     <span class="frame"><img class="cover" src="../../covers/9782360933334.webp" alt="Couverture de Matières premières" loading="lazy">
 </span>
@@ -83,7 +91,7 @@
     <span class="card-author">Alessandro Giraudo</span>
 <span class="card-price">24,00 €</span>  </a>
 </li>
-<li class="card" data-search="fragments d un parcours aventureux claude blanchemaison temporis" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
+<li class="card">
   <a href="../../livre/9782373002164/">
     <span class="frame"><img class="cover" src="../../covers/9782373002164.webp" alt="Couverture de Fragments d&#39;un parcours aventureux" loading="lazy">
 </span>

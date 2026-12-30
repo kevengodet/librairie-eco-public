@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,31 +37,37 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Scaling People</h1>
     <p class="authors">Claire Hughes Johnson</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+
+
+    <section>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Signalé · 22 juin 2024</span>
+  </div>
+<a class="button" href="../../emission/2024-06-22/?t=3185">▶ 53:05</a></div>
+    </section>
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <p>L'édition exacte n'a pas été retrouvée. Votre libraire pourra la chercher avec le titre et l'auteur.</p>
     </section>
 
-
-
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2024-06-22/?t=3185">La librairie de l&#39;éco du 22 juin 2024, à 53:05</a>
-          <span>Signalé</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="ricardos dream nat dyer wiley" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2024">
+<li class="card">
   <a href="../../livre/9781529225501/">
     <span class="frame"><img class="cover" src="../../covers/9781529225501.webp" alt="Couverture de Ricardo’s Dream" loading="lazy">
 </span>

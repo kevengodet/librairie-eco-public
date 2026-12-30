@@ -15,665 +15,215 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="./"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="./">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="./livres/">Livres</a>
     <a href="./themes/">Thèmes</a>
     <a href="./emissions/">Émissions</a>
+    <a href="./livres/">Livres</a>
     <a href="./a-propos/">À propos</a>
   </nav>
 </header></div>
 <main id="content">
-<section class="featured" aria-labelledby="featured">
-  <p class="kicker">Les auteurs invités · La librairie de l&#39;éco, 12 décembre 2026</p>
-  <h1 id="featured">Henri Guaino, Laurent Alexandre et Olivier Babeau</h1>
-  <div class="guests">
-    <article class="guest">
-      <div class="visuals">
-        <a href="./livre/9782213736228/" tabindex="-1" aria-hidden="true"><img class="cover" src="./covers/9782213736228.webp" alt="Couverture de Aurons-nous enfin un président ?">
-</a>
-      </div>
-      <div class="guest-body">
-        <p class="guest-authors">Henri Guaino</p>
-        <h2><a href="./livre/9782213736228/">Aurons-nous enfin un président ?</a></h2>
-<p class="guest-text">« Dans l’engrenage fatal où s’écroule l’ancien ordre du monde, il m’arrive de me dire que c’est le rendez-vous de la dernière chance avant que s’ouvre sous nos pas un abîme de violence. » <span class="signature">Fayard</span></p>      </div>
-    </article>
-    <article class="guest">
-      <div class="visuals">
-        <a href="./livre/9782283043875/" tabindex="-1" aria-hidden="true"><img class="cover" src="./covers/9782283043875.webp" alt="Couverture de IA : la présidentielle de la dernière chance">
-</a>
-      </div>
-      <div class="guest-body">
-        <p class="guest-authors">Laurent Alexandre et Olivier Babeau</p>
-        <h2><a href="./livre/9782283043875/">IA : la présidentielle de la dernière chance</a></h2>
-<p class="guest-text">L&#39;élection de 2027 sera la première du monde d&#39;après. Le prochain chef de l&#39;État devra faire face au tsunami de l&#39;Intelligence Artificielle qui va devenir la force structurante de l&#39;économie, de la guerre, du travail et de la… <span class="signature">Buchet-Chastel</span></p>      </div>
-    </article>
-  </div>
-  <a class="button" href="./emission/2026-12-12/">Voir l'émission</a>
+<section class="hero">
+  <p class="kicker">2 émissions et podcasts</p>
+  <h1>Qu’est-ce qu’on lit ?</h1>
+  <form class="search" action="livres/" role="search">
+    <div><input name="q" type="search" placeholder="Livre, auteur, éditeur" aria-label="Chercher un livre, un auteur ou un éditeur"><button>Chercher</button></div>
+  </form>
 </section>
-<form class="search" action="livres/" role="search">
-  <label for="q">Chercher un livre, un auteur ou un éditeur</label>
-  <div><input id="q" name="q" type="search"><button>Chercher</button></div>
-</form>
 <section>
-  <h2 class="section-title">Les dernières <em>émissions</em></h2>
-<section class="row">
-  <header>
-    <h3><a href="./emission/2026-12-19/">La librairie de l&#39;éco, 19 décembre 2026</a></h3>
-    <span>51 livres</span>
-  </header>
-  <ul class="shelf" tabindex="0" aria-label="Livres de La librairie de l&#39;éco du 19 décembre 2026">
-<li class="card" data-search="la solitude des professeurs est infinie yannick haenel gallimard" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782073161925/">
-    <span class="frame"><img class="cover" src="./covers/9782073161925.webp" alt="Couverture de La solitude des professeurs est infinie">
-</span>
-    <span class="card-title">La solitude des professeurs est infinie</span>
-    <span class="card-author">Yannick Haenel</span>
-<span class="card-price">21,50 €</span>  </a>
-</li>
-<li class="card" data-search="nous les francais gerald andrieu franck dedieu jean laurent cassely laureline dupont raphael llorca laure coromines robert laffont" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="2026">
-  <a href="./livre/9782221285091/">
-    <span class="frame"><img class="cover" src="./covers/9782221285091.webp" alt="Couverture de Nous, les Français">
-</span>
-    <span class="card-title">Nous, les Français</span>
-    <span class="card-author">Gérald Andrieu, Franck Dedieu et 4 autres</span>
-<span class="card-price">25,00 €</span>  </a>
-</li>
-<li class="card" data-search="michelin une histoire secrete eric bourdais de charbonniere michel rollier le cherche midi" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+  <h2 class="section-title">Par <em>thème</em></h2>
+  <ul class="themes">
+  <li><a href="./theme/economie/">
+    <strong>Économie</strong>
+    <span>554 livres · 1 émission</span>
+  </a></li>
+  <li><a href="./theme/litterature/">
+    <strong>Littérature</strong>
+    <span>3 livres · 1 émission</span>
+  </a></li>
+</ul>
+
+</section>
+<section>
+  <h2 class="section-title">Les plus repris <em>ce mois-ci</em></h2>
+  <ul class="grid"><li class="card">
   <a href="./livre/9782749186290/">
-    <span class="frame"><img class="cover" src="./covers/9782749186290.webp" alt="Couverture de Michelin, une histoire secrète">
+    <span class="frame"><img class="cover" src="./covers/9782749186290.webp" alt="Couverture de Michelin, une histoire secrète" loading="lazy">
 </span>
     <span class="card-title">Michelin, une histoire secrète</span>
     <span class="card-author">Éric Bourdais de Charbonnière et Michel Rollier</span>
-<span class="card-price">19,50 €</span>  </a>
-</li>
-<li class="card" data-search="les caisses sont vides eric heyer pascal lokiec dominique meda flammarion" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782080166265/">
-    <span class="frame"><img class="cover" src="./covers/9782080166265.webp" alt="Couverture de Les caisses sont vides">
+<span class="card-price">19,50 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Les caisses sont vides</span>
-    <span class="card-author">Éric Heyer, Pascal Lokiec et Dominique Méda</span>
-<span class="card-price">8,60 €</span>  </a>
+ 2</span>  </a>
 </li>
-<li class="card" data-search="economie du desordre mondial jean tirole karine van der straeten albin michel" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview mention review" data-year="2026">
-  <a href="./livre/9782226514783/">
-    <span class="frame"><img class="cover" src="./covers/9782226514783.webp" alt="Couverture de Économie du désordre mondial">
-</span>
-    <span class="card-title">Économie du désordre mondial</span>
-    <span class="card-author">Jean Tirole et Karine Van der Straeten</span>
-<span class="card-price">21,90 €</span>  </a>
-</li>
-<li class="card" data-search="les caracteres originaux de l histoire rurale francaise marc bloch armand colin" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782200644512/">
-    <span class="frame"><img class="cover" src="./covers/9782200644512.webp" alt="Couverture de Les caractères originaux de l&#39;histoire rurale française">
-</span>
-    <span class="card-title">Les caractères originaux de l&#39;histoire rurale française</span>
-    <span class="card-author">Marc Bloch</span>
-<span class="card-price">23,90 €</span>  </a>
-</li>
-<li class="card" data-search="le casse du siecle sarah knafo fayard" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782213733135/">
-    <span class="frame"><img class="cover" src="./covers/9782213733135.webp" alt="Couverture de Le Casse du siècle">
-</span>
-    <span class="card-title">Le Casse du siècle</span>
-    <span class="card-author">Sarah Knafo</span>
-<span class="card-price">19,90 €</span>  </a>
-</li>
-<li class="card" data-search="l homme rare au temps de l ia clarisse perotti reille defi" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="">
-  <a href="./livre/9791044804501/">
-    <span class="frame"><img class="cover" src="./covers/l-homme-rare-au-temps-de-l-ia.webp" alt="Couverture de L&#39;homme rare au temps de l&#39;IA">
-</span>
-    <span class="card-title">L&#39;homme rare au temps de l&#39;IA</span>
-    <span class="card-author">Clarisse Perotti-Reille</span>
-  </a>
-</li>
-<li class="card" data-search="211 milliards fabien gay l atelier" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782708295742/">
-    <span class="frame"><img class="cover" src="./covers/9782708295742.webp" alt="Couverture de 211 Milliards">
-</span>
-    <span class="card-title">211 Milliards</span>
-    <span class="card-author">Fabien Gay</span>
-<span class="card-price">20,00 €</span>  </a>
-</li>
-<li class="card" data-search="sauver une histoire des secours durgence en france charles antoine wanecq presses de sciences po" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782724645804/">
-    <span class="frame"><img class="cover" src="./covers/9782724645804.webp" alt="Couverture de Sauver. Une histoire des secours d’urgence en France">
-</span>
-    <span class="card-title">Sauver. Une histoire des secours d’urgence en France</span>
-    <span class="card-author">Charles-Antoine Wanecq</span>
-<span class="card-price">26,00 €</span>  </a>
-</li>
-<li class="card" data-search="croire en la france resolument francois villeroy de galhau odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782415016876/">
-    <span class="frame"><img class="cover" src="./covers/9782415016876.webp" alt="Couverture de Croire en la France résolument">
-</span>
-    <span class="card-title">Croire en la France résolument</span>
-    <span class="card-author">François Villeroy de Galhau</span>
-<span class="card-price">23,90 €</span>  </a>
-</li>
-<li class="card" data-search="democratie francaise valery giscard d estaing fayard" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782213736518/">
-    <span class="frame"><img class="cover" src="./covers/9782213736518.webp" alt="Couverture de Démocratie française">
-</span>
-    <span class="card-title">Démocratie française</span>
-    <span class="card-author">Valéry Giscard d&#39;Estaing</span>
-<span class="card-price">15,00 €</span>  </a>
-</li>
-<li class="card" data-search="geopolitique de la dette anton brender odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782415015497/">
-    <span class="frame"><img class="cover" src="./covers/9782415015497.webp" alt="Couverture de Géopolitique de la dette">
-</span>
-    <span class="card-title">Géopolitique de la dette</span>
-    <span class="card-author">Anton Brender</span>
-<span class="card-price">21,90 €</span>  </a>
-</li>
-<li class="card" data-search="vers une economie humano centree pierre veltz editions de l aube" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="2026">
-  <a href="./livre/9782815973717/">
-    <span class="frame"><img class="cover" src="./covers/9782815973717.webp" alt="Couverture de Vers une économie humano-centrée">
-</span>
-    <span class="card-title">Vers une économie humano-centrée</span>
-    <span class="card-author">Pierre Veltz</span>
-<span class="card-price">15,00 €</span>  </a>
-</li>
-<li class="card" data-search="oceans guillaume pitron editions les liens qui liberent" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791020922045/">
-    <span class="frame"><img class="cover" src="./covers/9791020922045.webp" alt="Couverture de Océans">
-</span>
-    <span class="card-title">Océans</span>
-    <span class="card-author">Guillaume Pitron</span>
-<span class="card-price">23,00 €</span>  </a>
-</li>
-<li class="card" data-search="infodemie david colon tallandier" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791021062320/">
-    <span class="frame"><img class="cover" src="./covers/9791021062320.webp" alt="Couverture de Infodémie">
-</span>
-    <span class="card-title">Infodémie</span>
-    <span class="card-author">David Colon</span>
-<span class="card-price">24,50 €</span>  </a>
-</li>
-<li class="card" data-search="manuel des futurs climatiques beatrice cointe 1er parallele" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782850613517/">
-    <span class="frame"><img class="cover" src="./covers/9782850613517.webp" alt="Couverture de Manuel des futurs climatiques">
-</span>
-    <span class="card-title">Manuel des futurs climatiques</span>
-    <span class="card-author">Béatrice Cointe</span>
-<span class="card-price">10,00 €</span>  </a>
-</li>
-<li class="card" data-search="la greve des naissances herve le bras editions de l aube" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782815973106/">
-    <span class="frame"><img class="cover" src="./covers/9782815973106.webp" alt="Couverture de La grève des naissances">
-</span>
-    <span class="card-title">La grève des naissances</span>
-    <span class="card-author">Hervé Le Bras</span>
-<span class="card-price">17,90 €</span>  </a>
-</li>
-<li class="card" data-search="byzance judith herrin passes composes" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791040410911/">
-    <span class="frame"><img class="cover" src="./covers/9791040410911.webp" alt="Couverture de Byzance">
-</span>
-    <span class="card-title">Byzance</span>
-    <span class="card-author">Judith Herrin</span>
-<span class="card-price">27,00 €</span>  </a>
-</li>
-<li class="card" data-search="ia la presidentielle de la derniere chance laurent alexandre olivier babeau buchet chastel" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="2026">
-  <a href="./livre/9782283043875/">
-    <span class="frame"><img class="cover" src="./covers/9782283043875.webp" alt="Couverture de IA : la présidentielle de la dernière chance">
-</span>
-    <span class="card-title">IA : la présidentielle de la dernière chance</span>
-    <span class="card-author">Laurent Alexandre et Olivier Babeau</span>
-<span class="card-price">22,00 €</span>  </a>
-</li>
-<li class="card" data-search="alexandrine pomerie l audace de creer christelle delassus flammarion" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="./livre/9782080472557/">
-    <span class="frame"><img class="cover" src="./covers/9782080472557.webp" alt="Couverture de Alexandrine Pomerie, l&#39;audace de créer">
+    <span class="frame"><img class="cover" src="./covers/9782080472557.webp" alt="Couverture de Alexandrine Pomerie, l&#39;audace de créer" loading="lazy">
 </span>
     <span class="card-title">Alexandrine Pomerie, l&#39;audace de créer</span>
     <span class="card-author">Christelle Delassus</span>
-<span class="card-price">23,90 €</span>  </a>
-</li>
-<li class="card" data-search="j ai cotise j y ai droit bertrand martinot hermann" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791037047397/">
-    <span class="frame"><img class="cover" src="./covers/9791037047397.webp" alt="Couverture de « J&#39;ai cotisé, j&#39;y ai droit ! »">
+<span class="card-price">23,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">« J&#39;ai cotisé, j&#39;y ai droit ! »</span>
-    <span class="card-author">Bertrand Martinot</span>
-<span class="card-price">14,00 €</span>  </a>
+ 2</span>  </a>
 </li>
-<li class="card" data-search="contre l oligarchie internationale gabriel zucman seuil" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782021650952/">
-    <span class="frame"><img class="cover" src="./covers/9782021650952.webp" alt="Couverture de Contre l&#39;oligarchie internationale">
-</span>
-    <span class="card-title">Contre l&#39;oligarchie internationale</span>
-    <span class="card-author">Gabriel Zucman</span>
-<span class="card-price">7,50 €</span>  </a>
-</li>
-<li class="card" data-search="de la dignite des pauvres et des devoirs des riches jacques benigne bossuet alain supiot les belles lettres" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782251458359/">
-    <span class="frame"><img class="cover" src="./covers/9782251458359.webp" alt="Couverture de De la dignité des pauvres et des devoirs des riches">
-</span>
-    <span class="card-title">De la dignité des pauvres et des devoirs des riches</span>
-    <span class="card-author">Jacques-Bénigne Bossuet et Alain Supiot</span>
-<span class="card-price">17,50 €</span>  </a>
-</li>
-<li class="card" data-search="un capitalisme devenu fou alain minc guillaume erner flammarion" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="./livre/9782080157270/">
-    <span class="frame"><img class="cover" src="./covers/9782080157270.webp" alt="Couverture de Un capitalisme devenu fou">
+    <span class="frame"><img class="cover" src="./covers/9782080157270.webp" alt="Couverture de Un capitalisme devenu fou" loading="lazy">
 </span>
     <span class="card-title">Un capitalisme devenu fou</span>
     <span class="card-author">Alain Minc et Guillaume Erner</span>
-<span class="card-price">21,50 €</span>  </a>
-</li>
-<li class="card" data-search="la france est elle un pays communiste franz olivier giesbert plon" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782259325103/">
-    <span class="frame"><img class="cover" src="./covers/9782259325103.webp" alt="Couverture de La France est-elle un pays communiste ?">
+<span class="card-price">21,50 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">La France est-elle un pays communiste ?</span>
-    <span class="card-author">Franz-Olivier Giesbert</span>
-<span class="card-price">10,00 €</span>  </a>
+ 2</span>  </a>
 </li>
-<li class="card" data-search="riches ensemble anne laure delatte seuil" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="2026">
-  <a href="./livre/9782021611014/">
-    <span class="frame"><img class="cover" src="./covers/9782021611014.webp" alt="Couverture de Riches ensemble !">
-</span>
-    <span class="card-title">Riches ensemble !</span>
-    <span class="card-author">Anne-Laure Delatte</span>
-<span class="card-price">19,00 €</span>  </a>
-</li>
-<li class="card" data-search="what happened to liberal democracy daron acemoglu profile books" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9781805228677/">
-    <span class="frame"><img class="cover" src="./covers/9781805228677.webp" alt="Couverture de What Happened to Liberal Democracy?">
-</span>
-    <span class="card-title">What Happened to Liberal Democracy?</span>
-    <span class="card-author">Daron Acemoglu</span>
-  </a>
-</li>
-<li class="card" data-search="etat partout justice nulle part ingrid barrat arthur marle moise mitterrand chronique" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="2026">
-  <a href="./livre/9782366026481/">
-    <span class="frame"><img class="cover" src="./covers/9782366026481.webp" alt="Couverture de État partout, justice nulle part">
-</span>
-    <span class="card-title">État partout, justice nulle part</span>
-    <span class="card-author">Ingrid Barrat, Arthur Marle et Moïse Mitterrand</span>
-<span class="card-price">9,90 €</span>  </a>
-</li>
-<li class="card" data-search="cohen contre l intelligence joann sfar seuil" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782021560190/">
-    <span class="frame"><img class="cover" src="./covers/9782021560190.webp" alt="Couverture de Cohen contre l&#39;intelligence">
-</span>
-    <span class="card-title">Cohen contre l&#39;intelligence</span>
-    <span class="card-author">Joann Sfar</span>
-<span class="card-price">26,00 €</span>  </a>
-</li>
-<li class="card" data-search="une autre histoire des excrements fabien esculier actes sud" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782330218928/">
-    <span class="frame"><img class="cover" src="./covers/9782330218928.webp" alt="Couverture de Une autre histoire des excréments">
-</span>
-    <span class="card-title">Une autre histoire des excréments</span>
-    <span class="card-author">Fabien Esculier</span>
-<span class="card-price">21,00 €</span>  </a>
-</li>
-<li class="card" data-search="cimetieres sites cineraires et operations funeraires emmanuel aubin berger levrault" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782701323497/">
-    <span class="frame"><img class="cover" src="./covers/9782701323497.webp" alt="Couverture de Cimetières, sites cinéraires et opérations funéraires">
-</span>
-    <span class="card-title">Cimetières, sites cinéraires et opérations funéraires</span>
-    <span class="card-author">Emmanuel Aubin</span>
-<span class="card-price">77,00 €</span>  </a>
-</li>
-<li class="card" data-search="les fiances alessandro manzoni folio" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="1995">
-  <a href="./livre/9782070386390/">
-    <span class="frame"><img class="cover" src="./covers/9782070386390.webp" alt="Couverture de Les Fiancés">
-</span>
-    <span class="card-title">Les Fiancés</span>
-    <span class="card-author">Alessandro Manzoni</span>
-<span class="card-price">13,90 €</span>  </a>
-</li>
-<li class="card" data-search="photographie de l art faber jerome duval hamel lourdes arizpe florian ebner actes sud" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782330222048/">
-    <span class="frame"><img class="cover" src="./covers/9782330222048.webp" alt="Couverture de Photographie de l&#39;Art faber">
-</span>
-    <span class="card-title">Photographie de l&#39;Art faber</span>
-    <span class="card-author">Jérôme Duval-Hamel, Lourdes Arizpe et Florian Ebner</span>
-<span class="card-price">38,00 €</span>  </a>
-</li>
-<li class="card" data-search="infographie des empires gabriel martinez gros julien peltier passes composes" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791040401704/">
-    <span class="frame"><img class="cover" src="./covers/9791040401704.webp" alt="Couverture de Infographie des Empires">
-</span>
-    <span class="card-title">Infographie des Empires</span>
-    <span class="card-author">Gabriel Martinez-Gros et Julien Peltier</span>
-<span class="card-price">28,00 €</span>  </a>
-</li>
-<li class="card" data-search="le dessous des cartes face au chaos du monde emilie aubry tallandier" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791021068315/">
-    <span class="frame"><img class="cover" src="./covers/9791021068315.webp" alt="Couverture de Le dessous des cartes. Face au chaos du monde">
-</span>
-    <span class="card-title">Le dessous des cartes. Face au chaos du monde</span>
-    <span class="card-author">Émilie Aubry</span>
-<span class="card-price">29,90 €</span>  </a>
-</li>
-<li class="card" data-search="ils devront en parler olivier garnier jean luc tavernier editions de l aube" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2027">
-  <a href="./livre/9782815976336/">
-    <span class="frame"><img class="cover" src="./covers/9782815976336.webp" alt="Couverture de Ils devront en parler">
-</span>
-    <span class="card-title">Ils devront en parler</span>
-    <span class="card-author">Olivier Garnier et Jean-Luc Tavernier</span>
-<span class="card-price">19,00 €</span>  </a>
-</li>
-<li class="card" data-search="la grande transmission melanie plouviez la decouverte" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782348090943/">
-    <span class="frame"><img class="cover" src="./covers/9782348090943.webp" alt="Couverture de La grande transmission">
-</span>
-    <span class="card-title">La grande transmission</span>
-    <span class="card-author">Mélanie Plouviez</span>
-<span class="card-price">17,00 €</span>  </a>
-</li>
-<li class="card" data-search="pour une economie antifasciste isabella weber la decouverte" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782348093364/">
-    <span class="frame"><img class="cover" src="./covers/9782348093364.webp" alt="Couverture de Pour une économie antifasciste">
-</span>
-    <span class="card-title">Pour une économie antifasciste</span>
-    <span class="card-author">Isabella Weber</span>
-<span class="card-price">24,90 €</span>  </a>
-</li>
-<li class="card" data-search="lucky luciano frederic martinez passes composes" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9791040406778/">
-    <span class="frame"><img class="cover" src="./covers/9791040406778.webp" alt="Couverture de Lucky Luciano">
-</span>
-    <span class="card-title">Lucky Luciano</span>
-    <span class="card-author">Frédéric Martinez</span>
-<span class="card-price">23,00 €</span>  </a>
-</li>
-<li class="card" data-search="lady first christine lagarde editions de l observatoire" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9791032939932/">
-    <span class="frame"><img class="cover" src="./covers/own-94cb33f6ba382bca.webp" alt="Couverture de Lady First">
-</span>
-    <span class="card-title">Lady First</span>
-    <span class="card-author">Christine Lagarde</span>
-<span class="card-price">24,00 €</span>  </a>
-</li>
-<li class="card" data-search="abolir l impot sur la mort geoffroy didier fayard" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782213736716/">
-    <span class="frame"><img class="cover" src="./covers/9782213736716.webp" alt="Couverture de Abolir l&#39;impôt sur la mort">
-</span>
-    <span class="card-title">Abolir l&#39;impôt sur la mort</span>
-    <span class="card-author">Geoffroy Didier</span>
-<span class="card-price">10,00 €</span>  </a>
-</li>
-<li class="card" data-search="le peril populiste patrick artus marie paule virard odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782415017903/">
-    <span class="frame"><img class="cover" src="./covers/9782415017903.webp" alt="Couverture de Le Péril populiste">
-</span>
-    <span class="card-title">Le Péril populiste</span>
-    <span class="card-author">Patrick Artus et Marie-Paule Virard</span>
-<span class="card-price">21,90 €</span>  </a>
-</li>
-<li class="card" data-search="nos enfants pourront ils encore se loger olivier lendrevie fyp editions" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782364052918/">
-    <span class="frame"><img class="cover" src="./covers/9782364052918.webp" alt="Couverture de Nos enfants pourront-ils encore se loger ?">
-</span>
-    <span class="card-title">Nos enfants pourront-ils encore se loger ?</span>
-    <span class="card-author">Olivier Lendrevie</span>
-<span class="card-price">23,00 €</span>  </a>
-</li>
-<li class="card" data-search="l impuissance de l etat benjamin morel albin michel" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782226507587/">
-    <span class="frame"><img class="cover" src="./covers/9782226507587.webp" alt="Couverture de L&#39;Impuissance de l&#39;Etat">
-</span>
-    <span class="card-title">L&#39;Impuissance de l&#39;Etat</span>
-    <span class="card-author">Benjamin Morel</span>
-<span class="card-price">19,90 €</span>  </a>
-</li>
-<li class="card" data-search="pour une consommation bonne philippe moati odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782415017187/">
-    <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>Pour une consommation bonne</span></span>
-</span>
-    <span class="card-title">Pour une consommation bonne</span>
-    <span class="card-author">Philippe Moati</span>
-<span class="card-price">23,90 €</span>  </a>
-</li>
-<li class="card" data-search="ouvertures frederic lordon la decouverte" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782348096723/">
-    <span class="frame"><img class="cover" src="./covers/9782348096723.webp" alt="Couverture de Ouvertures">
-</span>
-    <span class="card-title">Ouvertures</span>
-    <span class="card-author">Frédéric Lordon</span>
-<span class="card-price">17,00 €</span>  </a>
-</li>
-<li class="card" data-search="les paradis fiscaux christian chavagneux ronen palan la decouverte" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2027">
-  <a href="./livre/9782348096693/">
-    <span class="frame"><img class="cover" src="./covers/9782348096693.webp" alt="Couverture de Les paradis fiscaux">
-</span>
-    <span class="card-title">Les paradis fiscaux</span>
-    <span class="card-author">Christian Chavagneux et Ronen Palan</span>
-<span class="card-price">11,00 €</span>  </a>
-</li>
-<li class="card" data-search="petit eloge de la secu julien damon presses de sciences po" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview mention" data-year="2025">
-  <a href="./livre/9782724645156/">
-    <span class="frame"><img class="cover" src="./covers/9782724645156.webp" alt="Couverture de Petit éloge de la Sécu">
-</span>
-    <span class="card-title">Petit éloge de la Sécu</span>
-    <span class="card-author">Julien Damon</span>
-<span class="card-price">8,00 €</span>  </a>
-</li>
-<li class="card" data-search="economix l histoire du capitalisme francais christian chavagneux enzo les arenes bd" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention review" data-year="2026">
+<li class="card">
   <a href="./livre/9791037516848/">
-    <span class="frame"><img class="cover" src="./covers/9791037516848.webp" alt="Couverture de Economix : L&#39;histoire du capitalisme français">
+    <span class="frame"><img class="cover" src="./covers/9791037516848.webp" alt="Couverture de Economix : L&#39;histoire du capitalisme français" loading="lazy">
 </span>
     <span class="card-title">Economix : L&#39;histoire du capitalisme français</span>
     <span class="card-author">Christian Chavagneux et Enzo</span>
-<span class="card-price">26,00 €</span>  </a>
-</li>
-<li class="card" data-search="dette publique jean marc daniel odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention review" data-year="2026">
-  <a href="./livre/9782415016326/">
-    <span class="frame"><img class="cover" src="./covers/9782415016326.webp" alt="Couverture de Dette publique">
+<span class="card-price">26,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Dette publique</span>
-    <span class="card-author">Jean-Marc Daniel</span>
-<span class="card-price">22,90 €</span>  </a>
+ 2</span>  </a>
 </li>
-  </ul>
-</section>
-<section class="row">
-  <header>
-    <h3><a href="./emission/2026-12-12/">La librairie de l&#39;éco, 12 décembre 2026</a></h3>
-    <span>7 livres</span>
-  </header>
-  <ul class="shelf" tabindex="0" aria-label="Livres de La librairie de l&#39;éco du 12 décembre 2026">
-<li class="card" data-search="aurons nous enfin un president henri guaino fayard" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
-  <a href="./livre/9782213736228/">
-    <span class="frame"><img class="cover" src="./covers/9782213736228.webp" alt="Couverture de Aurons-nous enfin un président ?" loading="lazy">
-</span>
-    <span class="card-title">Aurons-nous enfin un président ?</span>
-    <span class="card-author">Henri Guaino</span>
-<span class="card-price">10,00 €</span>  </a>
-</li>
-<li class="card" data-search="ia la presidentielle de la derniere chance laurent alexandre olivier babeau buchet chastel" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview review" data-year="2026">
-  <a href="./livre/9782283043875/">
-    <span class="frame"><img class="cover" src="./covers/9782283043875.webp" alt="Couverture de IA : la présidentielle de la dernière chance" loading="lazy">
-</span>
-    <span class="card-title">IA : la présidentielle de la dernière chance</span>
-    <span class="card-author">Laurent Alexandre et Olivier Babeau</span>
-<span class="card-price">22,00 €</span>  </a>
-</li>
-<li class="card" data-search="l etrange faillite charles gave pierre de taillac editions" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782364453586/">
-    <span class="frame"><img class="cover" src="./covers/9782364453586.webp" alt="Couverture de L&#39;étrange faillite" loading="lazy">
-</span>
-    <span class="card-title">L&#39;étrange faillite</span>
-    <span class="card-author">Charles Gave</span>
-<span class="card-price">19,90 €</span>  </a>
-</li>
-<li class="card" data-search="saints patrons aurore gorius divergences" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791097088989/">
-    <span class="frame"><img class="cover" src="./covers/9791097088989.webp" alt="Couverture de Saints patrons" loading="lazy">
-</span>
-    <span class="card-title">Saints patrons</span>
-    <span class="card-author">Aurore Gorius</span>
-<span class="card-price">17,00 €</span>  </a>
-</li>
-<li class="card" data-search="le fondateur giuliano da empoli gallimard" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782073170651/">
-    <span class="frame"><img class="cover" src="./covers/9782073170651.webp" alt="Couverture de Le fondateur" loading="lazy">
-</span>
-    <span class="card-title">Le fondateur</span>
-    <span class="card-author">Giuliano da Empoli</span>
-<span class="card-price">21,50 €</span>  </a>
-</li>
-<li class="card" data-search="photographie de l art faber jerome duval hamel lourdes arizpe florian ebner actes sud" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782330222048/">
-    <span class="frame"><img class="cover" src="./covers/9782330222048.webp" alt="Couverture de Photographie de l&#39;Art faber" loading="lazy">
-</span>
-    <span class="card-title">Photographie de l&#39;Art faber</span>
-    <span class="card-author">Jérôme Duval-Hamel, Lourdes Arizpe et Florian Ebner</span>
-<span class="card-price">38,00 €</span>  </a>
-</li>
-<li class="card" data-search="du caddie au clic charlotte dennery le cherche midi" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782749186450/">
-    <span class="frame"><img class="cover" src="./covers/9782749186450.webp" alt="Couverture de Du Caddie au Clic" loading="lazy">
-</span>
-    <span class="card-title">Du Caddie au Clic</span>
-    <span class="card-author">Charlotte Dennery</span>
-<span class="card-price">20,00 €</span>  </a>
-</li>
-  </ul>
-</section>
-<section class="row">
-  <header>
-    <h3><a href="./emission/2026-12-05/">La librairie de l&#39;éco, 5 décembre 2026</a></h3>
-    <span>7 livres</span>
-  </header>
-  <ul class="shelf" tabindex="0" aria-label="Livres de La librairie de l&#39;éco du 5 décembre 2026">
-<li class="card" data-search="l age des revolutions nathan perl rosenthal passes composes" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
-  <a href="./livre/9791040411864/">
-    <span class="frame"><img class="cover" src="./covers/9791040411864.webp" alt="Couverture de L&#39;Âge des Révolutions" loading="lazy">
-</span>
-    <span class="card-title">L&#39;Âge des Révolutions</span>
-    <span class="card-author">Nathan Perl-Rosenthal</span>
-<span class="card-price">27,00 €</span>  </a>
-</li>
-<li class="card" data-search="contre l oligarchie internationale gabriel zucman seuil" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782021650952/">
-    <span class="frame"><img class="cover" src="./covers/9782021650952.webp" alt="Couverture de Contre l&#39;oligarchie internationale" loading="lazy">
-</span>
-    <span class="card-title">Contre l&#39;oligarchie internationale</span>
-    <span class="card-author">Gabriel Zucman</span>
-<span class="card-price">7,50 €</span>  </a>
-</li>
-<li class="card" data-search="le libertarianisme sebastien care que sais je" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="./livre/9782715413412/">
     <span class="frame"><img class="cover" src="./covers/9782715413412.webp" alt="Couverture de Le Libertarianisme" loading="lazy">
 </span>
     <span class="card-title">Le Libertarianisme</span>
     <span class="card-author">Sébastien Caré</span>
-<span class="card-price">10,00 €</span>  </a>
-</li>
-<li class="card" data-search="quand leurope se reveillera jan emeryk rosciszewski dominique de lastours kamil kaminski pierre de taillac editions" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782364453685/">
-    <span class="frame"><img class="cover" src="./covers/9782364453685.webp" alt="Couverture de Quand l’Europe se réveillera" loading="lazy">
+<span class="card-price">10,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Quand l’Europe se réveillera</span>
-    <span class="card-author">Jan Emeryk Rościszewski, Dominique de Lastours et Kamil Kaminski</span>
-<span class="card-price">19,90 €</span>  </a>
+ 2</span>  </a>
 </li>
-<li class="card" data-search="l epoque de tous les dangers robert boyer la decouverte" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782348079504/">
-    <span class="frame"><img class="cover" src="./covers/9782348079504.webp" alt="Couverture de L&#39;époque de tous les dangers" loading="lazy">
+<li class="card">
+  <a href="./livre/9791020922045/">
+    <span class="frame"><img class="cover" src="./covers/9791020922045.webp" alt="Couverture de Océans" loading="lazy">
 </span>
-    <span class="card-title">L&#39;époque de tous les dangers</span>
-    <span class="card-author">Robert Boyer</span>
-<span class="card-price">22,00 €</span>  </a>
-</li>
-<li class="card" data-search="ernest labrousse 1895 1988 pionnier de lhistoire economique et sociale yves catonne l harmattan" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782336611693/">
-    <span class="frame"><img class="cover" src="./covers/9782336611693.webp" alt="Couverture de Ernest Labrousse (1895-1988) pionnier de l’histoire économique et sociale" loading="lazy">
+    <span class="card-title">Océans</span>
+    <span class="card-author">Guillaume Pitron</span>
+<span class="card-price">23,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Ernest Labrousse (1895-1988) pionnier de l’histoire économique et sociale</span>
-    <span class="card-author">Yves Catonné</span>
-<span class="card-price">30,00 €</span>  </a>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="poor charlie s almanack the essential wit and wisdom of charles t munger charles t munger stripe" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="">
-  <a href="./livre/9781578643660/">
-    <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>Poor Charlie&#39;s Almanack: The Essential Wit and Wisdom of Charles T. Munger</span></span>
+<li class="card">
+  <a href="./livre/9782815973106/">
+    <span class="frame"><img class="cover" src="./covers/9782815973106.webp" alt="Couverture de La grève des naissances" loading="lazy">
 </span>
-    <span class="card-title">Poor Charlie&#39;s Almanack: The Essential Wit and Wisdom of Charles T. Munger</span>
-    <span class="card-author">Charles T. Munger</span>
-  </a>
-</li>
-  </ul>
-</section>
-<section class="row">
-  <header>
-    <h3><a href="./emission/2026-11-28/">La librairie de l&#39;éco, 28 novembre 2026</a></h3>
-    <span>8 livres</span>
-  </header>
-  <ul class="shelf" tabindex="0" aria-label="Livres de La librairie de l&#39;éco du 28 novembre 2026">
-<li class="card" data-search="adresse au futur president de la republique sylvie goulard odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
-  <a href="./livre/9782415016609/">
-    <span class="frame"><img class="cover" src="./covers/9782415016609.webp" alt="Couverture de Adresse au futur Président de la République" loading="lazy">
+    <span class="card-title">La grève des naissances</span>
+    <span class="card-author">Hervé Le Bras</span>
+<span class="card-price">17,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Adresse au futur Président de la République</span>
-    <span class="card-author">Sylvie Goulard</span>
-<span class="card-price">22,90 €</span>  </a>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="a priori c est foutu mais on peut s en sortir pierre larrouturou l atelier" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
-  <a href="./livre/9782708295865/">
-    <span class="frame"><img class="cover" src="./covers/9782708295865.webp" alt="Couverture de A priori, c&#39;est foutu... Mais on peut s&#39;en sortir" loading="lazy">
+<li class="card">
+  <a href="./livre/9782021650952/">
+    <span class="frame"><img class="cover" src="./covers/9782021650952.webp" alt="Couverture de Contre l&#39;oligarchie internationale" loading="lazy">
 </span>
-    <span class="card-title">A priori, c&#39;est foutu... Mais on peut s&#39;en sortir</span>
-    <span class="card-author">Pierre Larrouturou</span>
-<span class="card-price">20,00 €</span>  </a>
-</li>
-<li class="card" data-search="les banques centrales a la croisee des chemins georges ugeux odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782415016968/">
-    <span class="frame"><img class="cover" src="./covers/9782415016968.webp" alt="Couverture de Les Banques centrales à la croisée des chemins" loading="lazy">
+    <span class="card-title">Contre l&#39;oligarchie internationale</span>
+    <span class="card-author">Gabriel Zucman</span>
+<span class="card-price">7,50 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Les Banques centrales à la croisée des chemins</span>
-    <span class="card-author">Georges Ugeux</span>
-<span class="card-price">22,90 €</span>  </a>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="une autre voie est possible pascal lokiec eric heyer dominique meda flammarion" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2020">
-  <a href="./livre/9782080205490/">
-    <span class="frame"><img class="cover" src="./covers/9782080205490.webp" alt="Couverture de Une autre voie est possible" loading="lazy">
+<li class="card">
+  <a href="./livre/9782415016326/">
+    <span class="frame"><img class="cover" src="./covers/9782415016326.webp" alt="Couverture de Dette publique" loading="lazy">
 </span>
-    <span class="card-title">Une autre voie est possible</span>
-    <span class="card-author">Pascal Lokiec, Éric Heyer et Dominique Méda</span>
-<span class="card-price">11,00 €</span>  </a>
-</li>
-<li class="card" data-search="economica victoria bateman headline" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
-  <a href="./livre/9781035415779/">
-    <span class="frame"><img class="cover" src="./covers/9781035415779.webp" alt="Couverture de Economica" loading="lazy">
+    <span class="card-title">Dette publique</span>
+    <span class="card-author">Jean-Marc Daniel</span>
+<span class="card-price">22,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Economica</span>
-    <span class="card-author">Victoria Bateman</span>
-  </a>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="salaries en justice aude lejeune presses de sciences po" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782724646108/">
-    <span class="frame"><img class="cover" src="./covers/9782724646108.webp" alt="Couverture de Salariés en justice" loading="lazy">
+<li class="card">
+  <a href="./livre/9782364453586/">
+    <span class="frame"><img class="cover" src="./covers/9782364453586.webp" alt="Couverture de L&#39;étrange faillite" loading="lazy">
 </span>
-    <span class="card-title">Salariés en justice</span>
-    <span class="card-author">Aude Lejeune</span>
-<span class="card-price">23,00 €</span>  </a>
-</li>
-<li class="card" data-search="byzance judith herrin passes composes" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9791040410911/">
-    <span class="frame"><img class="cover" src="./covers/9791040410911.webp" alt="Couverture de Byzance" loading="lazy">
+    <span class="card-title">L&#39;étrange faillite</span>
+    <span class="card-author">Charles Gave</span>
+<span class="card-price">19,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
 </span>
-    <span class="card-title">Byzance</span>
-    <span class="card-author">Judith Herrin</span>
-<span class="card-price">27,00 €</span>  </a>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="bcbg mantoux viot robert laffont" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
-  <a href="./livre/9782221286616/">
-    <span class="frame"><img class="cover" src="./covers/9782221286616.webp" alt="Couverture de BCBG" loading="lazy">
+<li class="card">
+  <a href="./livre/9791097088989/">
+    <span class="frame"><img class="cover" src="./covers/9791097088989.webp" alt="Couverture de Saints patrons" loading="lazy">
 </span>
-    <span class="card-title">BCBG</span>
-    <span class="card-author">Mantoux et Viot</span>
-<span class="card-price">22,90 €</span>  </a>
+    <span class="card-title">Saints patrons</span>
+    <span class="card-author">Aurore Gorius</span>
+<span class="card-price">17,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
-  </ul>
-</section>
-  <p class="center"><a class="button secondary" href="emissions/">Toutes les émissions</a></p>
+<li class="card">
+  <a href="./livre/9782850352447/">
+    <span class="frame"><img class="cover" src="./covers/9782850352447.webp" alt="Couverture de Mon sans-gêne d&#39;épistolier notoire" loading="lazy">
+</span>
+    <span class="card-title">Mon sans-gêne d&#39;épistolier notoire</span>
+    <span class="card-author">Gaston Chaissac et Dominique Brunet</span>
+<span class="card-price">39,00 €</span>  </a>
+</li>
+</ul>
+  <p class="center"><a class="button second" href="emissions/">Voir les 2 émissions</a></p>
 </section>
 </main>
 <footer class="bottom"><div class="footer">

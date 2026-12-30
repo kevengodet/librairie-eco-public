@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,39 +37,52 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>La santé est un combat pour transformer la société</h1>
     <p class="authors">Stéphane Junique</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
+
+
+
+    <section>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 7 juin 2025</span>
+  </div>
+<a class="button" href="../../emission/2025-06-07/?t=88">▶ 01:28</a></div>
+    </section>
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <p>L'édition exacte n'a pas été retrouvée. Votre libraire pourra la chercher avec le titre et l'auteur.</p>
     </section>
 
-
-
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-06-07/?t=88">La librairie de l&#39;éco du 7 juin 2025, à 01:28</a>
-          <span>Auteur invité</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="des lobbys au comptoir daniel benamouzig joan cortinas raisons d agir" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
+<li class="card">
   <a href="../../livre/9791097084462/">
     <span class="frame"><img class="cover" src="../../covers/9791097084462.webp" alt="Couverture de Des lobbys au comptoir" loading="lazy">
 </span>
     <span class="card-title">Des lobbys au comptoir</span>
     <span class="card-author">Daniel Benamouzig et Joan Cortinas</span>
-<span class="card-price">14,00 €</span>  </a>
+<span class="card-price">14,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="la france a la loupe europeenne pierre andre buigues dunod" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782100884612/">
     <span class="frame"><img class="cover" src="../../covers/9782100884612.webp" alt="Couverture de La France à la loupe européenne" loading="lazy">
 </span>
@@ -75,21 +90,35 @@
     <span class="card-author">Pierre-André Buigues</span>
 <span class="card-price">19,90 €</span>  </a>
 </li>
-<li class="card" data-search="regarder d un oeil neuf cass r sunstein richard h thaler odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
+<li class="card">
   <a href="../../livre/9782415010591/">
     <span class="frame"><img class="cover" src="../../covers/9782415010591.webp" alt="Couverture de Regarder d&#39;un oeil neuf" loading="lazy">
 </span>
     <span class="card-title">Regarder d&#39;un oeil neuf</span>
     <span class="card-author">Cass R. Sunstein et Richard H. Thaler</span>
-<span class="card-price">24,90 €</span>  </a>
+<span class="card-price">24,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
-<li class="card" data-search="en finir avec l esprit cartesien alexandre tissot hermann" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
+<li class="card">
   <a href="../../livre/9791037041654/">
     <span class="frame"><img class="cover" src="../../covers/9791037041654.webp" alt="Couverture de En finir avec l&#39;esprit cartésien" loading="lazy">
 </span>
     <span class="card-title">En finir avec l&#39;esprit cartésien</span>
     <span class="card-author">Alexandre Tissot</span>
-<span class="card-price">20,00 €</span>  </a>
+<span class="card-price">20,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
   </ul>
 </section>

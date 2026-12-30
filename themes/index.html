@@ -15,18 +15,29 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../livres/">Livres</a>
-    <a href="../themes/">Thèmes</a>
+    <a href="../themes/" aria-current="page">Thèmes</a>
     <a href="../emissions/">Émissions</a>
+    <a href="../livres/">Livres</a>
     <a href="../a-propos/">À propos</a>
   </nav>
 </header></div>
 <main id="content">
 <h1 class="section-title">Les <em>thèmes</em></h1>
-<ul class="index">
-<li><a href="../theme/economie/">Économie</a> <span>554 livres</span></li></ul>
+<ul class="themes">
+  <li><a href="../theme/economie/">
+    <strong>Économie</strong>
+    <span>554 livres · 1 émission</span>
+  </a></li>
+  <li><a href="../theme/litterature/">
+    <strong>Littérature</strong>
+    <span>3 livres · 1 émission</span>
+  </a></li>
+</ul>
+
 </main>
 <footer class="bottom"><div class="footer">
   <p>Site indépendant, sans lien avec les émissions citées. Les textes de présentation et les couvertures appartiennent à leurs éditeurs. <a href="../a-propos/">En savoir plus</a></p>

@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,71 +37,68 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Voyage en utopie</h1>
     <p class="authors">Benoît Simat et Daniel Casanave</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>avis : ont aimé</dt><dd><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 2</dd></div>    </dl>
+
+
+    <section>
+      <h2>Les avis (2)</h2>
+<div class="line">
+  <span><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+</span>
+  <div>
+    <strong><a href="../../critique/christian-chavagneux/">Christian Chavagneux</a></strong>
+    <a class="where" href="../../emission/2025-03-22/?t=1635">La librairie de l&#39;éco · 22 mars 2025</a>
+<details><summary>Citations</summary><blockquote>« C&#39;est assez formidable et c&#39;est très bien troussé, c&#39;est très bien écrit. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/77198910-c957-4588-a058-44a0a470dd84/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=77198910-c957-4588-a058-44a0a470dd84&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-03-22T21%3A15%3A42&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+22+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="1635" data-end="1818" aria-label="Écouter cet avis">▶ 27:15</button>
+</div>
+<div class="line">
+  <span><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+</span>
+  <div>
+    <strong><a href="../../critique/julien-damont/">Julien Damont</a></strong>
+    <a class="where" href="../../emission/2025-03-22/?t=1818">La librairie de l&#39;éco · 22 mars 2025</a>
+<details><summary>Citations</summary><blockquote>« C&#39;est extrêmement intéressant, c&#39;est bien troussé, comme le dit Christian. »</blockquote><blockquote>« C&#39;est vraiment d&#39;actualité. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/77198910-c957-4588-a058-44a0a470dd84/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=77198910-c957-4588-a058-44a0a470dd84&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-03-22T21%3A15%3A42&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+22+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="1818" data-end="1989" aria-label="Écouter cet avis">▶ 30:18</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <p>L'édition exacte n'a pas été retrouvée. Votre libraire pourra la chercher avec le titre et l'auteur.</p>
     </section>
 
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <img class="portrait" src="../../badges/christian-chavagneux.webp" alt="Christian Chavagneux" width="72" height="72" loading="lazy">
-
-        <div>
-          <header>
-            <h3><a href="../../critique/christian-chavagneux/">Christian Chavagneux</a></h3>
-<span class="opinion opinion-like" title="Aimé">
-  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
-    <circle class="head" cx="16" cy="16" r="14.5"/>
-    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
-    <path d="M9.5 19.5q6.5 7.5 13 0"/>
-  </svg>
-</span>
-          </header>
-<blockquote>« C&#39;est assez formidable et c&#39;est très bien troussé, c&#39;est très bien écrit. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/77198910-c957-4588-a058-44a0a470dd84/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=77198910-c957-4588-a058-44a0a470dd84&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-03-22T21%3A15%3A42&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+22+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="1635" data-end="1818">▶ Écouter cette critique</button>
-            <a href="../../emission/2025-03-22/?t=1635">Voir dans l'émission du 22 mars 2025</a>
-          </p>
-        </div>
-      </article>
-      <article class="review">
-        <span class="portrait initials" aria-hidden="true">JD</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/julien-damont/">Julien Damont</a></h3>
-<span class="opinion opinion-like" title="Aimé">
-  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
-    <circle class="head" cx="16" cy="16" r="14.5"/>
-    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
-    <path d="M9.5 19.5q6.5 7.5 13 0"/>
-  </svg>
-</span>
-          </header>
-<blockquote>« C&#39;est extrêmement intéressant, c&#39;est bien troussé, comme le dit Christian. »</blockquote><blockquote>« C&#39;est vraiment d&#39;actualité. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/77198910-c957-4588-a058-44a0a470dd84/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=77198910-c957-4588-a058-44a0a470dd84&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-03-22T21%3A15%3A42&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+22+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="1818" data-end="1989">▶ Écouter cette critique</button>
-            <a href="../../emission/2025-03-22/?t=1818">Voir dans l'émission du 22 mars 2025</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-03-22/?t=1605">La librairie de l&#39;éco du 22 mars 2025, à 26:45</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="travail emile zola folio" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782073083869/">
     <span class="frame"><img class="cover" src="../../covers/9782073083869.webp" alt="Couverture de Travail" loading="lazy">
 </span>
@@ -107,7 +106,7 @@
     <span class="card-author">Émile Zola</span>
 <span class="card-price">9,50 €</span>  </a>
 </li>
-<li class="card" data-search="l etrange voyage de donald crowhurst ron hall nicholas tomalin jacques mordal arthaud" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2018">
+<li class="card">
   <a href="../../livre/9782081421226/">
     <span class="frame"><img class="cover" src="../../covers/9782081421226.webp" alt="Couverture de L&#39;étrange voyage de Donald Crowhurst" loading="lazy">
 </span>
@@ -115,7 +114,7 @@
     <span class="card-author">Ron Hall, Nicholas Tomalin et Jacques Mordal</span>
 <span class="card-price">19,90 €</span>  </a>
 </li>
-<li class="card" data-search="croire en la france resolument francois villeroy de galhau odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782415016876/">
     <span class="frame"><img class="cover" src="../../covers/9782415016876.webp" alt="Couverture de Croire en la France résolument" loading="lazy">
 </span>
@@ -123,7 +122,7 @@
     <span class="card-author">François Villeroy de Galhau</span>
 <span class="card-price">23,90 €</span>  </a>
 </li>
-<li class="card" data-search="bureautopia lucie carbone dunod" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
+<li class="card">
   <a href="../../livre/9782100892440/">
     <span class="frame"><img class="cover" src="../../covers/9782100892440.webp" alt="Couverture de Bureautopia" loading="lazy">
 </span>

@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,44 +37,39 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Réarmer l&#39;Europe, relever le défi de l&#39;intégration économique et de l&#39;innovation</h1>
     <p class="authors">Emmanuelle Auriol, Sébastien Jean et Alain Quinet</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong><a href="../../critique/emmanuel-lechypre/">Emmanuel Lechypre</a></strong>
+    <a class="where" href="../../emission/2026-03-14/?t=2374">La librairie de l&#39;éco · 14 mars 2026</a>
+  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/a2942734-5c6e-4943-9cac-3acbda6e569a/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=a2942734-5c6e-4943-9cac-3acbda6e569a&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-03-14T21%3A57%3A57&amp;episode_title=La+librairie+de+l%27%C3%A9co+%E2%80%93+Samedi+14+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2374" data-end="2895" aria-label="Écouter cet avis">▶ 39:34</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <p>L'édition exacte n'a pas été retrouvée. Votre libraire pourra la chercher avec le titre et l'auteur.</p>
     </section>
 
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <img class="portrait" src="../../badges/emmanuel-lechypre.webp" alt="Emmanuel Lechypre" width="72" height="72" loading="lazy">
-
-        <div>
-          <header>
-            <h3><a href="../../critique/emmanuel-lechypre/">Emmanuel Lechypre</a></h3>
-          </header>
-          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/a2942734-5c6e-4943-9cac-3acbda6e569a/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=a2942734-5c6e-4943-9cac-3acbda6e569a&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-03-14T21%3A57%3A57&amp;episode_title=La+librairie+de+l%27%C3%A9co+%E2%80%93+Samedi+14+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2374" data-end="2895">▶ Écouter cette critique</button>
-            <a href="../../emission/2026-03-14/?t=2374">Voir dans l'émission du 14 mars 2026</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-03-14/?t=2346">La librairie de l&#39;éco du 14 mars 2026, à 39:06</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="innovation au carre paul francois fournier anne carriere" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="">
+<li class="card">
   <a href="../../livre/innovation-au-carre/">
     <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>Innovation au carré</span></span>
 </span>
@@ -80,7 +77,7 @@
     <span class="card-author">Paul François Fournier</span>
   </a>
 </li>
-<li class="card" data-search="reindustrialiser le defi dune generation olivier lluansi deviations" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2024">
+<li class="card">
   <a href="../../livre/9782376924876/">
     <span class="frame"><img class="cover" src="../../covers/9782376924876.webp" alt="Couverture de Réindustrialiser : le défi d’une génération" loading="lazy">
 </span>
@@ -88,7 +85,7 @@
     <span class="card-author">Olivier Lluansi</span>
 <span class="card-price">23,00 €</span>  </a>
 </li>
-<li class="card" data-search="le defi des inegalites amerique latine asie une comparaison economique pierre salama la decouverte" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2006">
+<li class="card">
   <a href="../../livre/9782707148988/">
     <span class="frame"><img class="cover" src="../../covers/9782707148988.webp" alt="Couverture de Le défi des inégalités Amérique latine-Asie une comparaison économique" loading="lazy">
 </span>
@@ -96,7 +93,7 @@
     <span class="card-author">Pierre Salama</span>
 <span class="card-price">22,00 €</span>  </a>
 </li>
-<li class="card" data-search="l avenir de paris jean claude prager le lys bleu editions" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2025">
+<li class="card">
   <a href="../../livre/9791042291426/">
     <span class="frame"><img class="cover" src="../../covers/9791042291426.webp" alt="Couverture de L&#39;avenir de Paris" loading="lazy">
 </span>

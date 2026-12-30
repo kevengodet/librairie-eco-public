@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,33 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Olympique Lyonnais</h1>
 <p class="subtitle">La révolution Michele Kang</p>    <p class="authors">Sasha Beckermann</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 19,50 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+    <section>
+      <h2>Présentation</h2>
+      <div class="description"><p>Comment une femme d&#39;affaires américaine milliardaire qui s&#39;intéressait uniquement au développement du football féminin, s&#39;est-elle retrouvée à la tête d&#39;un club comme l&#39;Olympique Lyonnais, mastodonte du football français, devenant la première présidente d&#39;un club de Ligue 1 ? Et avec succès, puisque le club est actuellement dans le haut du classement du championnat, toujours engagé en Ligue Europa (au 9 mars), et semble avoir retrouvé un équilibre et une sérénité que l&#39;on n&#39;avait plus connus depuis son rachat par John Textor.</p><p>Michele Kang a repris le club en mains et ce n&#39;est pas un hasard. Depuis 2019 et la Coupe du monde de football féminin, la milliardaire américaine investit largement dans le football pratiqué par les femmes avec une vision qui a très rarement été vue jusqu&#39;ici : en faire un business à part entière, avec ses propres codes, ses propres infrastructures, pas une sous-section du football masculin. Elle a racheté trois clubs — Washington Spirit, London City Lionesses et OL Lyonnes — et bientôt un quatrième en Espagne. Tous ces clubs appartiennent à la galaxie Kynisca, qu&#39;elle a créée, et qui est la première organisation mondiale de football féminin multi-équipes qui aura notamment pour objectif d&#39;investir dans la recherche en sciences du sport pour entraîner des femmes en tant que femmes.</p><p>Ce livre, c&#39;est aussi l&#39;histoire d&#39;une femme — dont les parents attendaient désespérément qu&#39;elle soit un homme — qui a quitté la Corée du Sud, où elle est née, avec l&#39;argent de sa dot en poche au lieu de se marier. Elle a subi des discriminations parce que femme et parce que immigrée, c&#39;est une histoire comme les USA savent les faire, celle d&#39;une self-made Woman.</p></div>
+      <p class="signature">Amphora</p>
+    </section>
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong><a href="../../critique/paul-waller/">Paul Waller</a></strong>
+    <a class="where" href="../../emission/2026-09-19/?t=2885">La librairie de l&#39;éco · 19 septembre 2026</a>
+<details><summary>Citations</summary><blockquote>« Alors, vous avez décidé de vous intéresser et vous vous êtes passionné pour ce livre-enquête de la journaliste Sacha Beckerman. Olympique Lyonnais, la révolution Michel Kang, qui sort tout juste chez Enfora. »</blockquote><blockquote>« Oui, tout à fait. Et là, c&#39;est un changement radical puisque la présidence, elle va passer du sulfureux et incontrôlable John Textor à Michel Kang, la boss lady qui va remettre sur pied un club qui est globalement au bord du gouffre. »</blockquote><blockquote>« Et franchement, le redressement est quand même plutôt réussi. Oui, parce que c&#39;est là que ce livre, il est passionnant, nous permet de comprendre comment en une semaine chrono, Michelle Kang, elle va rassembler tout le monde autour de la table pour monter un projet qui va finalement répondre à toutes les inquiétudes de la DNCG et ça c&#39;est vertigineux. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/b1846b25-78b9-49dc-b914-a83c0c14a49c/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=b1846b25-78b9-49dc-b914-a83c0c14a49c&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-09-19T06%3A21%3A30&amp;episode_title=La+librairie+de+l%27%C3%A9co+-+Samedi+19+septembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2885" data-end="3181" aria-label="Écouter cet avis">▶ 48:05</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">19,50 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,41 +72,12 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Présentation</h2>
-      <div class="description"><p>Comment une femme d&#39;affaires américaine milliardaire qui s&#39;intéressait uniquement au développement du football féminin, s&#39;est-elle retrouvée à la tête d&#39;un club comme l&#39;Olympique Lyonnais, mastodonte du football français, devenant la première présidente d&#39;un club de Ligue 1 ? Et avec succès, puisque le club est actuellement dans le haut du classement du championnat, toujours engagé en Ligue Europa (au 9 mars), et semble avoir retrouvé un équilibre et une sérénité que l&#39;on n&#39;avait plus connus depuis son rachat par John Textor.</p><p>Michele Kang a repris le club en mains et ce n&#39;est pas un hasard. Depuis 2019 et la Coupe du monde de football féminin, la milliardaire américaine investit largement dans le football pratiqué par les femmes avec une vision qui a très rarement été vue jusqu&#39;ici : en faire un business à part entière, avec ses propres codes, ses propres infrastructures, pas une sous-section du football masculin. Elle a racheté trois clubs — Washington Spirit, London City Lionesses et OL Lyonnes — et bientôt un quatrième en Espagne. Tous ces clubs appartiennent à la galaxie Kynisca, qu&#39;elle a créée, et qui est la première organisation mondiale de football féminin multi-équipes qui aura notamment pour objectif d&#39;investir dans la recherche en sciences du sport pour entraîner des femmes en tant que femmes.</p><p>Ce livre, c&#39;est aussi l&#39;histoire d&#39;une femme — dont les parents attendaient désespérément qu&#39;elle soit un homme — qui a quitté la Corée du Sud, où elle est née, avec l&#39;argent de sa dot en poche au lieu de se marier. Elle a subi des discriminations parce que femme et parce que immigrée, c&#39;est une histoire comme les USA savent les faire, celle d&#39;une self-made Woman.</p></div>
-      <p class="signature">Amphora</p>
-    </section>
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <span class="portrait initials" aria-hidden="true">PW</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/paul-waller/">Paul Waller</a></h3>
-          </header>
-<blockquote>« Alors, vous avez décidé de vous intéresser et vous vous êtes passionné pour ce livre-enquête de la journaliste Sacha Beckerman. Olympique Lyonnais, la révolution Michel Kang, qui sort tout juste chez Enfora. »</blockquote><blockquote>« Oui, tout à fait. Et là, c&#39;est un changement radical puisque la présidence, elle va passer du sulfureux et incontrôlable John Textor à Michel Kang, la boss lady qui va remettre sur pied un club qui est globalement au bord du gouffre. »</blockquote><blockquote>« Et franchement, le redressement est quand même plutôt réussi. Oui, parce que c&#39;est là que ce livre, il est passionnant, nous permet de comprendre comment en une semaine chrono, Michelle Kang, elle va rassembler tout le monde autour de la table pour monter un projet qui va finalement répondre à toutes les inquiétudes de la DNCG et ça c&#39;est vertigineux. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/b1846b25-78b9-49dc-b914-a83c0c14a49c/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=b1846b25-78b9-49dc-b914-a83c0c14a49c&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-09-19T06%3A21%3A30&amp;episode_title=La+librairie+de+l%27%C3%A9co+-+Samedi+19+septembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2885" data-end="3181">▶ Écouter cette critique</button>
-            <a href="../../emission/2026-09-19/?t=2885">Voir dans l'émission du 19 septembre 2026</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-09-19/?t=2878">La librairie de l&#39;éco du 19 septembre 2026, à 47:58</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="foot business luc arondel richard duotoy odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782415015121/">
     <span class="frame"><img class="cover" src="../../covers/9782415015121.webp" alt="Couverture de Foot business" loading="lazy">
 </span>

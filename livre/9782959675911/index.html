@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,16 +37,12 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Aïon 1</h1>
 <p class="subtitle">Aïon : Tome 1</p>    <p class="authors">Marjorie Lebrun, Stéphane Amarsy et Kevyn Bek</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
-    <section class="purchase" aria-labelledby="buy">
-      <h2 id="buy">Acheter ce livre</h2>
-<p class="price">8,90 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
-        <li><a class="button" href="https://www.leslibraires.fr/livre/9782959675911/" rel="noopener">leslibraires.fr</a></li>
-        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782959675911" rel="noopener">Place des Libraires</a></li>
-      </ul>
-    </section>
+<p><a class="button" href="#buy">Acheter · 8,90 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
 
     <section>
       <h2>Présentation</h2>
@@ -54,20 +52,30 @@
 
 
     <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-01-10/?t=104">La librairie de l&#39;éco du 10 janvier 2026, à 01:44</a>
-          <span>Auteur invité</span>
-        </li>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 10 janvier 2026</span>
+  </div>
+<a class="button" href="../../emission/2026-01-10/?t=104">▶ 01:44</a></div>
+    </section>
+
+    <section class="purchase" aria-labelledby="buy">
+      <h2 id="buy">Acheter ce livre</h2>
+<p class="price">8,90 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
+        <li><a class="button" href="https://www.leslibraires.fr/livre/9782959675911/" rel="noopener">leslibraires.fr</a></li>
+        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782959675911" rel="noopener">Place des Libraires</a></li>
       </ul>
     </section>
+
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="sauver le monde pour le changer et pas linverse pierre etienne franc editions de l aube" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2025">
+<li class="card">
   <a href="../../livre/9782815968348/">
     <span class="frame"><img class="cover" src="../../covers/9782815968348.webp" alt="Couverture de Sauver le monde pour le changer (et pas l’inverse)" loading="lazy">
 </span>

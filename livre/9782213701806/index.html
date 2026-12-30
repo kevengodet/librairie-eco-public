@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,47 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>La Religion industrielle</h1>
     <p class="authors">Pierre Musso</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>avis : ont aimé</dt><dd><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</dd></div>    </dl>
+
+    <section>
+      <h2>Présentation</h2>
+      <div class="description"><p>L’industrie est une vision du monde et pas seulement un phénomène historique. Avant d’être machinisme, elle est une grande machinerie intellectuelle. Nous vivons et nous croyons dans les « Révolutions industrielles » qui se multiplient depuis deux siècles.</p><p>Cet ouvrage porte un regard anthropologique et philosophique de l’Occident sur lui-même. Cet Occidental selfie met au jour sa puissante religion industrielle, jamais vue comme telle.</p><p>L’industrie absorbe tout. Elle fait tenir l’architecture culturelle de l’Occident. Car l’Occident a bien une religion. Il ne s’est produit aucune « sécularisation ». La religion ne peut disparaître : elle se métamorphose. Avec la « Révolution industrielle », un « nouveau christianisme » technoscientifique a été formulé.</p><p>Cet ouvrage donne à voir la naissance, dans la matrice chrétienne, d’une religion rationnelle qui est désormais notre croyance universelle. L’esprit industriel s’est emparé du plus grand mystère de l’Occident chrétien, celui de l’Incarnation, et l’a inscrit dans divers grands Corps pour transformer le monde : ceux du Christ, de la Nature, de l’Humanité et de l’Ordinateur.</p><p>Pierre Musso explore la généalogie de la religion industrielle et met en évidence trois bifurcations majeures institutionnalisées dans le monastère (xie-xiiie siècles), la manufacture (xviie-xviiie) puis l’usine (xixe), avant de constituer l’entreprise (xxe-xxie). Son élaboration s’est accomplie sur huit siècles pour atteindre son apogée avec la « Révolution managériale », la cybernétique et la numérisation.</p></div>
+      <p class="signature">Fayard</p>
+    </section>
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+</span>
+  <div>
+    <strong><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></strong>
+    <a class="where" href="../../emission/2024-09-07/?t=2456">La librairie de l&#39;éco · 7 septembre 2024</a>
+<details><summary>Citations</summary><blockquote>« c&#39;est la religion industrielle, monastères, manufactures, usines, une généalogie de l&#39;entreprise »</blockquote><blockquote>« ils ont eu une influence aussi industrielle dès le 13e siècle »</blockquote><blockquote>« il est parfois, c&#39;est un philosophe qui écrit, donc voilà, il y a des moments où S&#39;ennuie un peu, mais il est hyper intéressant »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/d48788c2-acc0-40f9-a2c1-e355ed6c1cd2/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=d48788c2-acc0-40f9-a2c1-e355ed6c1cd2&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2024-09-07T20%3A12%3A31&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+7+septembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2456" data-end="3070" aria-label="Écouter cet avis">▶ 40:56</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <ul>
@@ -46,42 +86,6 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Présentation</h2>
-      <div class="description"><p>L’industrie est une vision du monde et pas seulement un phénomène historique. Avant d’être machinisme, elle est une grande machinerie intellectuelle. Nous vivons et nous croyons dans les « Révolutions industrielles » qui se multiplient depuis deux siècles.</p><p>Cet ouvrage porte un regard anthropologique et philosophique de l’Occident sur lui-même. Cet Occidental selfie met au jour sa puissante religion industrielle, jamais vue comme telle.</p><p>L’industrie absorbe tout. Elle fait tenir l’architecture culturelle de l’Occident. Car l’Occident a bien une religion. Il ne s’est produit aucune « sécularisation ». La religion ne peut disparaître : elle se métamorphose. Avec la « Révolution industrielle », un « nouveau christianisme » technoscientifique a été formulé.</p><p>Cet ouvrage donne à voir la naissance, dans la matrice chrétienne, d’une religion rationnelle qui est désormais notre croyance universelle. L’esprit industriel s’est emparé du plus grand mystère de l’Occident chrétien, celui de l’Incarnation, et l’a inscrit dans divers grands Corps pour transformer le monde : ceux du Christ, de la Nature, de l’Humanité et de l’Ordinateur.</p><p>Pierre Musso explore la généalogie de la religion industrielle et met en évidence trois bifurcations majeures institutionnalisées dans le monastère (xie-xiiie siècles), la manufacture (xviie-xviiie) puis l’usine (xixe), avant de constituer l’entreprise (xxe-xxie). Son élaboration s’est accomplie sur huit siècles pour atteindre son apogée avec la « Révolution managériale », la cybernétique et la numérisation.</p></div>
-      <p class="signature">Fayard</p>
-    </section>
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <span class="portrait initials" aria-hidden="true">FS</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></h3>
-<span class="opinion opinion-like" title="Aimé">
-  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
-    <circle class="head" cx="16" cy="16" r="14.5"/>
-    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
-    <path d="M9.5 19.5q6.5 7.5 13 0"/>
-  </svg>
-</span>
-          </header>
-<blockquote>« c&#39;est la religion industrielle, monastères, manufactures, usines, une généalogie de l&#39;entreprise »</blockquote><blockquote>« ils ont eu une influence aussi industrielle dès le 13e siècle »</blockquote><blockquote>« il est parfois, c&#39;est un philosophe qui écrit, donc voilà, il y a des moments où S&#39;ennuie un peu, mais il est hyper intéressant »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/d48788c2-acc0-40f9-a2c1-e355ed6c1cd2/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=d48788c2-acc0-40f9-a2c1-e355ed6c1cd2&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2024-09-07T20%3A12%3A31&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+7+septembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2456" data-end="3070">▶ Écouter cette critique</button>
-            <a href="../../emission/2024-09-07/?t=2456">Voir dans l'émission du 7 septembre 2024</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2024-09-07/?t=2456">La librairie de l&#39;éco du 7 septembre 2024, à 40:56</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <script src="../../static/player.js" defer></script>

@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,16 +37,12 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Bitcoin</h1>
 <p class="subtitle">Le choc géopolitique</p>    <p class="authors">Alexandre Stachtchenko et Jean-Charles Galli</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
-    <section class="purchase" aria-labelledby="buy">
-      <h2 id="buy">Acheter ce livre</h2>
-<p class="price">23,90 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
-        <li><a class="button" href="https://www.leslibraires.fr/livre/9782200640507/" rel="noopener">leslibraires.fr</a></li>
-        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782200640507" rel="noopener">Place des Libraires</a></li>
-      </ul>
-    </section>
+<p><a class="button" href="#buy">Acheter · 23,90 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
 
     <section>
       <h2>Présentation</h2>
@@ -54,26 +52,43 @@
 
 
     <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-06-14/?t=190">La librairie de l&#39;éco du 14 juin 2025, à 03:10</a>
-          <span>Auteur invité</span>
-        </li>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 14 juin 2025</span>
+  </div>
+<a class="button" href="../../emission/2025-06-14/?t=190">▶ 03:10</a></div>
+    </section>
+
+    <section class="purchase" aria-labelledby="buy">
+      <h2 id="buy">Acheter ce livre</h2>
+<p class="price">23,90 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
+        <li><a class="button" href="https://www.leslibraires.fr/livre/9782200640507/" rel="noopener">leslibraires.fr</a></li>
+        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782200640507" rel="noopener">Place des Libraires</a></li>
       </ul>
     </section>
+
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="le fmi de l ordre monetaire aux desordres financiers michel aglietta sandra moatti economica" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2000">
+<li class="card">
   <a href="../../livre/9782717840568/">
     <span class="frame"><img class="cover" src="../../covers/9782717840568.webp" alt="Couverture de Le FMI : De l&#39;ordre monétaire aux désordres financiers" loading="lazy">
 </span>
     <span class="card-title">Le FMI : De l&#39;ordre monétaire aux désordres financiers</span>
     <span class="card-author">Michel Aglietta et Sandra Moatti</span>
-<span class="card-price">15,99 €</span>  </a>
+<span class="card-price">15,99 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
   </ul>
 </section>

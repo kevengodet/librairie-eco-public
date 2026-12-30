@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,47 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Géopolitique du soja</h1>
     <p class="authors">Olivier Antoine</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 23,90 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>avis : ont aimé</dt><dd><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</dd></div>    </dl>
+
+    <section>
+      <h2>Présentation</h2>
+      <div class="description"><p>Fondement essentiel de la sécurité alimentaire, le soja s’est imposé en moins d’un siècle comme la principale source de protéines des systèmes agroalimentaires globaux. Redessinant les paysages agricoles, il a entraîné dans son sillage des impacts environnementaux notables – déforestation, généralisation des OGM, usage intensif de pesticides – et nourri de nouvelles rivalités entre puissances mondiales.</p><p>Quels sont les risques et les avantages pour les pays producteurs et importateurs ? Pourquoi le Brésil, les États-Unis, et la Chine se disputent-ils le contrôle de cette ressource stratégique ? Pourquoi l’Union Européenne continue-t-elle de dépendre si massivement de cette ressource ? Et alors que de nouvelles frontières du soja se dessinent, dans des pays comme la Russie et certains États africains, quelles alternatives émergent pour remplacer le &#34;roi soja&#34; ?</p><p>À travers une analyse des grands pôles de production et de flux commerciaux, cet ouvrage examine les enjeux de souveraineté alimentaire et les tensions inhérentes à l’expansion d’un modèle agricole mondialisé.</p><p>Un voyage géopolitique captivant, entre défis économiques, conflits environnementaux et résilience des communautés locales face à un modèle agricole mondialisé.</p></div>
+      <p class="signature">Armand Colin</p>
+    </section>
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+</span>
+  <div>
+    <strong><a href="../../critique/adrien-guillaume-padovan/">Adrien-Guillaume Padovan</a></strong>
+    <a class="where" href="../../emission/2026-01-10/?t=2808">La librairie de l&#39;éco · 10 janvier 2026</a>
+<details><summary>Citations</summary><blockquote>« Emmanuel, en un chiffre, rappelé dans le livre, en 20 ans, la production mondiale de soja a plus que doublé pour atteindre 428 millions de tonnes. C&#39;est l&#39;équivalent de plus de 6 fois la production mondiale totale de céréales en France. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/7b45d21d-252a-491b-b819-158558404e19/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=7b45d21d-252a-491b-b819-158558404e19&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-01-11T00%3A04%3A08&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+10+janvier&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2808" data-end="3068" aria-label="Écouter cet avis">▶ 46:48</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">23,90 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,48 +86,12 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Présentation</h2>
-      <div class="description"><p>Fondement essentiel de la sécurité alimentaire, le soja s’est imposé en moins d’un siècle comme la principale source de protéines des systèmes agroalimentaires globaux. Redessinant les paysages agricoles, il a entraîné dans son sillage des impacts environnementaux notables – déforestation, généralisation des OGM, usage intensif de pesticides – et nourri de nouvelles rivalités entre puissances mondiales.</p><p>Quels sont les risques et les avantages pour les pays producteurs et importateurs ? Pourquoi le Brésil, les États-Unis, et la Chine se disputent-ils le contrôle de cette ressource stratégique ? Pourquoi l’Union Européenne continue-t-elle de dépendre si massivement de cette ressource ? Et alors que de nouvelles frontières du soja se dessinent, dans des pays comme la Russie et certains États africains, quelles alternatives émergent pour remplacer le &#34;roi soja&#34; ?</p><p>À travers une analyse des grands pôles de production et de flux commerciaux, cet ouvrage examine les enjeux de souveraineté alimentaire et les tensions inhérentes à l’expansion d’un modèle agricole mondialisé.</p><p>Un voyage géopolitique captivant, entre défis économiques, conflits environnementaux et résilience des communautés locales face à un modèle agricole mondialisé.</p></div>
-      <p class="signature">Armand Colin</p>
-    </section>
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <span class="portrait initials" aria-hidden="true">AP</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/adrien-guillaume-padovan/">Adrien-Guillaume Padovan</a></h3>
-<span class="opinion opinion-like" title="Aimé">
-  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
-    <circle class="head" cx="16" cy="16" r="14.5"/>
-    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
-    <path d="M9.5 19.5q6.5 7.5 13 0"/>
-  </svg>
-</span>
-          </header>
-<blockquote>« Emmanuel, en un chiffre, rappelé dans le livre, en 20 ans, la production mondiale de soja a plus que doublé pour atteindre 428 millions de tonnes. C&#39;est l&#39;équivalent de plus de 6 fois la production mondiale totale de céréales en France. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/7b45d21d-252a-491b-b819-158558404e19/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=7b45d21d-252a-491b-b819-158558404e19&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-01-11T00%3A04%3A08&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+10+janvier&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2808" data-end="3068">▶ Écouter cette critique</button>
-            <a href="../../emission/2026-01-10/?t=2808">Voir dans l'émission du 10 janvier 2026</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-01-10/?t=2808">La librairie de l&#39;éco du 10 janvier 2026, à 46:48</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="vers un nouveau modele agricole pierre marie aubert odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2025">
+<li class="card">
   <a href="../../livre/9782415011062/">
     <span class="frame"><img class="cover" src="../../covers/9782415011062.webp" alt="Couverture de Vers un nouveau modèle agricole" loading="lazy">
 </span>
@@ -95,7 +99,7 @@
     <span class="card-author">Pierre-Marie Aubert</span>
 <span class="card-price">22,90 €</span>  </a>
 </li>
-<li class="card" data-search="nourrir thierry blandinieres le cherche midi" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
+<li class="card">
   <a href="../../livre/9782749184883/">
     <span class="frame"><img class="cover" src="../../covers/9782749184883.webp" alt="Couverture de NOURRIR" loading="lazy">
 </span>

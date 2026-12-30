@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,28 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Regime change</h1>
     <p class="authors">Maggie Haberman et Jonathan Swan</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 33,30 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong><a href="../../critique/emmanuel-lechypre/">Emmanuel Lechypre</a></strong>
+    <a class="where" href="../../emission/2026-09-05/?t=612">La librairie de l&#39;éco · 5 septembre 2026</a>
+<details><summary>Citations</summary><blockquote>« Il faut le lire, c&#39;est le grand bouquin qu&#39;il faut lire. Il fait 500 pages, mais il faut le lire. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/54038d43-7804-4864-8413-67c7ce886262/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=54038d43-7804-4864-8413-67c7ce886262&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-09-05T20%3A59%3A16&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+5+septembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="612" data-end="1672" aria-label="Écouter cet avis">▶ 10:12</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">33,30 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,36 +67,12 @@
       </ul>
     </section>
 
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <img class="portrait" src="../../badges/emmanuel-lechypre.webp" alt="Emmanuel Lechypre" width="72" height="72" loading="lazy">
-
-        <div>
-          <header>
-            <h3><a href="../../critique/emmanuel-lechypre/">Emmanuel Lechypre</a></h3>
-          </header>
-<blockquote>« Il faut le lire, c&#39;est le grand bouquin qu&#39;il faut lire. Il fait 500 pages, mais il faut le lire. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/54038d43-7804-4864-8413-67c7ce886262/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=54038d43-7804-4864-8413-67c7ce886262&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-09-05T20%3A59%3A16&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+5+septembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="612" data-end="1672">▶ Écouter cette critique</button>
-            <a href="../../emission/2026-09-05/?t=612">Voir dans l'émission du 5 septembre 2026</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-09-05/?t=612">La librairie de l&#39;éco du 5 septembre 2026, à 10:12</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="crise politique crise de regime benjamin morel odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782415014797/">
     <span class="frame"><img class="cover" src="../../covers/9782415014797.webp" alt="Couverture de Crise politique, crise de régime" loading="lazy">
 </span>
@@ -83,7 +80,7 @@
     <span class="card-author">Benjamin Morel</span>
 <span class="card-price">18,90 €</span>  </a>
 </li>
-<li class="card" data-search="le code a change aurelie jean editions de l observatoire" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2024">
+<li class="card">
   <a href="../../livre/9791032932520/">
     <span class="frame"><img class="cover" src="../../covers/9791032932520.webp" alt="Couverture de Le Code a changé" loading="lazy">
 </span>
@@ -91,13 +88,20 @@
     <span class="card-author">Aurélie Jean</span>
 <span class="card-price">21,00 €</span>  </a>
 </li>
-<li class="card" data-search="2030 le travail a change gilles gateau le cherche midi" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2024">
+<li class="card">
   <a href="../../livre/9782749179346/">
     <span class="frame"><img class="cover" src="../../covers/9782749179346.webp" alt="Couverture de 2030... Le travail a changé" loading="lazy">
 </span>
     <span class="card-title">2030... Le travail a changé</span>
     <span class="card-author">Gilles Gateau</span>
-<span class="card-price">19,00 €</span>  </a>
+<span class="card-price">19,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
   </ul>
 </section>

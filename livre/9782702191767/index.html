@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,47 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>L&#39;Humanité face à l&#39;IA</h1>
     <p class="authors">Carlo d&#39;Asaro Biondo et Francis Morel</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 20,50 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>avis : ont aimé</dt><dd><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</dd></div>    </dl>
+
+    <section>
+      <h2>Présentation</h2>
+      <div class="description"><p>Leur première rencontre, en 2010, n’a duré que quelques minutes. Le temps pour Francis Morel, alors patron de presse, de claquer la porte d’une réunion avec Google, représenté par son directeur pour l’Europe, Carlo d’Asaro Biondo.</p><p>Contre toute attente, un dialogue fécond s’est ensuite tissé entre eux sur Internet et la déferlante de l’intelligence artificielle.</p><p>Ce livre en est le résultat.</p><p>Incarnant ainsi les deux côtés de la force, ils rassemblent ici leur vision d’acteurs de cette révolution numérique, depuis ses débuts jusqu’à l’irruption de l’IA. Méconnue il y a encore deux ans, l’IA est désormais de toutes les conversations. Demain, ses usages nous concerneront tous. Les auteurs nous donnent, non sans humour, les outils pour imaginer comment nous allons évoluer en tant qu’individus et en tant qu’espèce. C’est vital : comprendre nous permettra d’agir plutôt que de subir.</p><p>Le développement de l’IA ne doit rien au hasard. Pour en saisir les ressorts, cet essai riche et percutant nous invite à analyser les logiques qui sont à l’œuvre depuis plus de cinquante ans dans la Silicon Valley et interroge à travers des anecdotes vécues les visions et les méthodes des acteurs du numérique aujourd’hui.</p></div>
+      <p class="signature">Calmann-Lévy</p>
+    </section>
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+</span>
+  <div>
+    <strong><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></strong>
+    <a class="where" href="../../emission/2025-03-22/?t=2340">La librairie de l&#39;éco · 22 mars 2025</a>
+<details><summary>Citations</summary><blockquote>« C&#39;est surtout par la personnalité des deux auteurs. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/77198910-c957-4588-a058-44a0a470dd84/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=77198910-c957-4588-a058-44a0a470dd84&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-03-22T21%3A15%3A42&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+22+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2340" data-end="2957" aria-label="Écouter cet avis">▶ 39:00</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">20,50 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,42 +86,6 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Présentation</h2>
-      <div class="description"><p>Leur première rencontre, en 2010, n’a duré que quelques minutes. Le temps pour Francis Morel, alors patron de presse, de claquer la porte d’une réunion avec Google, représenté par son directeur pour l’Europe, Carlo d’Asaro Biondo.</p><p>Contre toute attente, un dialogue fécond s’est ensuite tissé entre eux sur Internet et la déferlante de l’intelligence artificielle.</p><p>Ce livre en est le résultat.</p><p>Incarnant ainsi les deux côtés de la force, ils rassemblent ici leur vision d’acteurs de cette révolution numérique, depuis ses débuts jusqu’à l’irruption de l’IA. Méconnue il y a encore deux ans, l’IA est désormais de toutes les conversations. Demain, ses usages nous concerneront tous. Les auteurs nous donnent, non sans humour, les outils pour imaginer comment nous allons évoluer en tant qu’individus et en tant qu’espèce. C’est vital : comprendre nous permettra d’agir plutôt que de subir.</p><p>Le développement de l’IA ne doit rien au hasard. Pour en saisir les ressorts, cet essai riche et percutant nous invite à analyser les logiques qui sont à l’œuvre depuis plus de cinquante ans dans la Silicon Valley et interroge à travers des anecdotes vécues les visions et les méthodes des acteurs du numérique aujourd’hui.</p></div>
-      <p class="signature">Calmann-Lévy</p>
-    </section>
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <span class="portrait initials" aria-hidden="true">FS</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></h3>
-<span class="opinion opinion-like" title="Aimé">
-  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
-    <circle class="head" cx="16" cy="16" r="14.5"/>
-    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
-    <path d="M9.5 19.5q6.5 7.5 13 0"/>
-  </svg>
-</span>
-          </header>
-<blockquote>« C&#39;est surtout par la personnalité des deux auteurs. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/77198910-c957-4588-a058-44a0a470dd84/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=77198910-c957-4588-a058-44a0a470dd84&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2025-03-22T21%3A15%3A42&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+22+mars&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2340" data-end="2957">▶ Écouter cette critique</button>
-            <a href="../../emission/2025-03-22/?t=2340">Voir dans l'émission du 22 mars 2025</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-03-22/?t=2309">La librairie de l&#39;éco du 22 mars 2025, à 38:29</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <script src="../../static/player.js" defer></script>

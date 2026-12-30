@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,44 +37,39 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Harbour de huit cents</h1>
     <p class="authors">Jean-Louis de Montesquiou</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong><a href="../../critique/christian-chavagneux/">Christian Chavagneux</a></strong>
+    <a class="where" href="../../emission/2026-07-11/?t=2352">La librairie de l&#39;éco · 11 juillet 2026</a>
+<details><summary>Citations</summary><blockquote>« Et le disciple de Paul Bourget, c&#39;est un livre absolument remarquable. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/992c56b3-a468-4c25-a697-5f7eeb8ea251/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=992c56b3-a468-4c25-a697-5f7eeb8ea251&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-07-11T21%3A05%3A00&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+11+juillet&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2352" data-end="2383" aria-label="Écouter cet avis">▶ 39:12</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <p>L'édition exacte n'a pas été retrouvée. Votre libraire pourra la chercher avec le titre et l'auteur.</p>
     </section>
 
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <img class="portrait" src="../../badges/christian-chavagneux.webp" alt="Christian Chavagneux" width="72" height="72" loading="lazy">
-
-        <div>
-          <header>
-            <h3><a href="../../critique/christian-chavagneux/">Christian Chavagneux</a></h3>
-          </header>
-<blockquote>« Et le disciple de Paul Bourget, c&#39;est un livre absolument remarquable. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/992c56b3-a468-4c25-a697-5f7eeb8ea251/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=992c56b3-a468-4c25-a697-5f7eeb8ea251&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-07-11T21%3A05%3A00&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+11+juillet&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2352" data-end="2383">▶ Écouter cette critique</button>
-            <a href="../../emission/2026-07-11/?t=2352">Voir dans l'émission du 11 juillet 2026</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-07-11/?t=2352">La librairie de l&#39;éco du 11 juillet 2026, à 39:12</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="qui controle la mer controle le monde arnaud orain flammarion" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782080172433/">
     <span class="frame"><img class="cover" src="../../covers/9782080172433.webp" alt="Couverture de Qui contrôle la mer contrôle le monde ?" loading="lazy">
 </span>
@@ -80,21 +77,28 @@
     <span class="card-author">Arnaud Orain</span>
 <span class="card-price">10,50 €</span>  </a>
 </li>
-<li class="card" data-search="la fin d un monde pierre haski stock" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
+  <a href="../../livre/9782415011260/">
+    <span class="frame"><img class="cover" src="../../covers/9782415011260.webp" alt="Couverture de La Nouvelle guerre des monnaies" loading="lazy">
+</span>
+    <span class="card-title">La Nouvelle guerre des monnaies</span>
+    <span class="card-author">Marc Schwartz et Christian de Boissieu</span>
+<span class="card-price">24,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 2</span>  </a>
+</li>
+<li class="card">
   <a href="../../livre/9782234086494/">
     <span class="frame"><img class="cover" src="../../covers/9782234086494.webp" alt="Couverture de La fin d&#39;un monde" loading="lazy">
 </span>
     <span class="card-title">La fin d&#39;un monde</span>
     <span class="card-author">Pierre Haski</span>
 <span class="card-price">22,00 €</span>  </a>
-</li>
-<li class="card" data-search="la nouvelle guerre des monnaies marc schwartz christian de boissieu odile jacob" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
-  <a href="../../livre/9782415011260/">
-    <span class="frame"><img class="cover" src="../../covers/9782415011260.webp" alt="Couverture de La Nouvelle guerre des monnaies" loading="lazy">
-</span>
-    <span class="card-title">La Nouvelle guerre des monnaies</span>
-    <span class="card-author">Marc Schwartz et Christian de Boissieu</span>
-<span class="card-price">24,90 €</span>  </a>
 </li>
   </ul>
 </section>

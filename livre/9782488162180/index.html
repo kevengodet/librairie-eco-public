@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,16 +37,12 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Sous l&#39;emprise du code : comment le numérique menace la souveraineté des états</h1>
     <p class="authors">Cherkaoui Nouamane</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
-    <section class="purchase" aria-labelledby="buy">
-      <h2 id="buy">Acheter ce livre</h2>
-<p class="price">22,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
-        <li><a class="button" href="https://www.leslibraires.fr/livre/9782488162180/" rel="noopener">leslibraires.fr</a></li>
-        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782488162180" rel="noopener">Place des Libraires</a></li>
-      </ul>
-    </section>
+<p><a class="button" href="#buy">Acheter · 22,00 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
 
     <section>
       <h2>Présentation</h2>
@@ -54,20 +52,30 @@
 
 
     <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-07-04/?t=1164">La librairie de l&#39;éco du 4 juillet 2026, à 19:24</a>
-          <span>Auteur invité</span>
-        </li>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 4 juillet 2026</span>
+  </div>
+<a class="button" href="../../emission/2026-07-04/?t=1164">▶ 19:24</a></div>
+    </section>
+
+    <section class="purchase" aria-labelledby="buy">
+      <h2 id="buy">Acheter ce livre</h2>
+<p class="price">22,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
+        <li><a class="button" href="https://www.leslibraires.fr/livre/9782488162180/" rel="noopener">leslibraires.fr</a></li>
+        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782488162180" rel="noopener">Place des Libraires</a></li>
       </ul>
     </section>
+
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="le code a change aurelie jean editions de l observatoire" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2024">
+<li class="card">
   <a href="../../livre/9791032932520/">
     <span class="frame"><img class="cover" src="../../covers/9791032932520.webp" alt="Couverture de Le Code a changé" loading="lazy">
 </span>
@@ -75,13 +83,20 @@
     <span class="card-author">Aurélie Jean</span>
 <span class="card-price">21,00 €</span>  </a>
 </li>
-<li class="card" data-search="trump contre l europe aurore lalucq les petits matins" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782363834942/">
     <span class="frame"><img class="cover" src="../../covers/9782363834942.webp" alt="Couverture de Trump contre l&#39;Europe" loading="lazy">
 </span>
     <span class="card-title">Trump contre l&#39;Europe</span>
     <span class="card-author">Aurore Lalucq</span>
-<span class="card-price">14,00 €</span>  </a>
+<span class="card-price">14,00 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 1</span>  </a>
 </li>
   </ul>
 </section>

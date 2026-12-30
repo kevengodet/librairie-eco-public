@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,16 +37,12 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Les paradis fiscaux</h1>
     <p class="authors">Christian Chavagneux et Ronen Palan</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
-    <section class="purchase" aria-labelledby="buy">
-      <h2 id="buy">Acheter ce livre</h2>
-<p class="price">11,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
-        <li><a class="button" href="https://www.leslibraires.fr/livre/9782348096693/" rel="noopener">leslibraires.fr</a></li>
-        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782348096693" rel="noopener">Place des Libraires</a></li>
-      </ul>
-    </section>
+<p><a class="button" href="#buy">Acheter · 11,00 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
 
     <section>
       <h2>Présentation</h2>
@@ -54,26 +52,44 @@
 
 
     <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-12-19/?t=3113">La librairie de l&#39;éco du 19 décembre 2026, à 51:53</a>
-          <span>Signalé</span>
-        </li>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Signalé · 19 décembre 2026</span>
+  </div>
+<a class="button" href="../../emission/2026-12-19/?t=3113">▶ 51:53</a></div>
+    </section>
+
+    <section class="purchase" aria-labelledby="buy">
+      <h2 id="buy">Acheter ce livre</h2>
+<p class="price">11,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
+        <li><a class="button" href="https://www.leslibraires.fr/livre/9782348096693/" rel="noopener">leslibraires.fr</a></li>
+        <li><a class="button secondary" href="https://www.placedeslibraires.fr/livre/9782348096693" rel="noopener">Place des Libraires</a></li>
       </ul>
     </section>
+
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="les plus belles histoires de lescroquerie christian chavagneux seuil" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2020">
+<li class="card">
   <a href="../../livre/9782021425499/">
     <span class="frame"><img class="cover" src="../../covers/9782021425499.webp" alt="Couverture de Les Plus belles histoires de l’escroquerie" loading="lazy">
 </span>
     <span class="card-title">Les Plus belles histoires de l’escroquerie</span>
     <span class="card-author">Christian Chavagneux</span>
 <span class="card-price">23,00 €</span>  </a>
+</li>
+<li class="card">
+  <a href="../../livre/9782822411745/">
+    <span class="frame"><img class="cover" src="../../covers/9782822411745.webp" alt="Couverture de Trump face à un monde qui avait besoin de changements" loading="lazy">
+</span>
+    <span class="card-title">Trump face à un monde qui avait besoin de changements</span>
+    <span class="card-author">Hubert Rodarie</span>
+<span class="card-price">22,00 €</span>  </a>
 </li>
   </ul>
 </section>

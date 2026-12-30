@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,28 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Economie internationale des pays socialistes [Paperback] Marie Lavigne and Armand Colin</h1>
     <p class="authors">Marie Lavigne</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong><a href="../../critique/jean-marc-daniel/">Jean-Marc Daniel</a></strong>
+    <a class="where" href="../../emission/2026-11-07/?t=3220">La librairie de l&#39;éco · 7 novembre 2026</a>
+<details><summary>Citations</summary><blockquote>« Donc, grande œuvre et très utile pour comprendre. »</blockquote><blockquote>« Et replongez-vous quand même dans ces livres pour savoir. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/c9745a3a-3f3f-495c-a034-113db6af035d/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=c9745a3a-3f3f-495c-a034-113db6af035d&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-11-07T22%3A39%3A21&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+7+novembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="3220" data-end="3310" aria-label="Écouter cet avis">▶ 53:40</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
       <ul>
@@ -46,36 +67,12 @@
       </ul>
     </section>
 
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <img class="portrait" src="../../badges/jean-marc-daniel.webp" alt="Jean-Marc Daniel" width="72" height="72" loading="lazy">
-
-        <div>
-          <header>
-            <h3><a href="../../critique/jean-marc-daniel/">Jean-Marc Daniel</a></h3>
-          </header>
-<blockquote>« Donc, grande œuvre et très utile pour comprendre. »</blockquote><blockquote>« Et replongez-vous quand même dans ces livres pour savoir. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/c9745a3a-3f3f-495c-a034-113db6af035d/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=c9745a3a-3f3f-495c-a034-113db6af035d&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2026-11-07T22%3A39%3A21&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+7+novembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="3220" data-end="3310">▶ Écouter cette critique</button>
-            <a href="../../emission/2026-11-07/?t=3220">Voir dans l'émission du 7 novembre 2026</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2026-11-07/?t=3207">La librairie de l&#39;éco du 7 novembre 2026, à 53:27</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="les caracteres originaux de l histoire rurale francaise marc bloch armand colin" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782200644512/">
     <span class="frame"><img class="cover" src="../../covers/9782200644512.webp" alt="Couverture de Les caractères originaux de l&#39;histoire rurale française" loading="lazy">
 </span>
@@ -83,7 +80,7 @@
     <span class="card-author">Marc Bloch</span>
 <span class="card-price">23,90 €</span>  </a>
 </li>
-<li class="card" data-search="la premiere internationale en france michel cordyot l atelier" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
+<li class="card">
   <a href="../../livre/9782708294981/">
     <span class="frame"><img class="cover" src="../../covers/9782708294981.webp" alt="Couverture de La Première Internationale en France" loading="lazy">
 </span>
@@ -91,13 +88,20 @@
     <span class="card-author">Michel Cordyot</span>
 <span class="card-price">29,50 €</span>  </a>
 </li>
-<li class="card" data-search="la couturiere de marie antoinette audrey millet tallandier" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2025">
+<li class="card">
   <a href="../../livre/9791021065093/">
     <span class="frame"><img class="cover" src="../../covers/9791021065093.webp" alt="Couverture de La couturière de Marie-Antoinette" loading="lazy">
 </span>
     <span class="card-title">La couturière de Marie-Antoinette</span>
     <span class="card-author">Audrey Millet</span>
-<span class="card-price">21,90 €</span>  </a>
+<span class="card-price">21,90 €</span><span class="card-likes"><span class="opinion opinion-like" title="Aimé">
+  <svg viewBox="0 0 32 32" role="img" aria-label="Aimé">
+    <circle class="head" cx="16" cy="16" r="14.5"/>
+    <circle class="eye" cx="11" cy="13" r="2"/><circle class="eye" cx="21" cy="13" r="2"/>
+    <path d="M9.5 19.5q6.5 7.5 13 0"/>
+  </svg>
+</span>
+ 2</span>  </a>
 </li>
   </ul>
 </section>

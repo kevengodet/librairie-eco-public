@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,33 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Espionner, mentir, détruire</h1>
     <p class="authors">Martin Untersinger</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 24,00 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+    </dl>
+
+    <section>
+      <h2>Présentation</h2>
+      <div class="description"><p>Berkeley, 1987, Clifford Stoll découvre une incroyable toile de hackers qui ont pénétré les systèmes informatiques de l’armée américaine. Iran, 2010, un ordinateur s’éteint, et le virus Stuxnet prend le contrôle à distance de dizaines de centrifugeuses et.. les détruit. France, 2012, une campagne de cyber espionnage chinois contamine les plus hauts lieux du pouvoir grâce à l’envoi de courriels presque parfaits. Quelques années plus tard, le logiciel Pegasus est découvert sur les portables sécurisés de nos plus grands dirigeants. La sécurité informatique était une arrière-pensée, ou un sujet de série d’anticipation : elle est aujourd’hui au cœur de notre réflexion politique, stratégique et militaire.</p><p>Dans ce récit brillant élaboré au plus près du terrain, Martin Untersinger nous révèle la grande histoire du cyber et ses petits secrets, et nous donne les clés pour comprendre les frontières du cyberespace, aussi floues que son cadre légal. Derrière les noms étonnants ou poétiques (NotPetya Turla, Wannacry, Medoc, FireEye, APT29, Dalia), des êtres d’exception, des légendes, des secrets… On croise ainsi un expert de parkour urbain et de pirates informatiques chinois ; une dame discrète arborant un collier de perles, cheffe du temple le mieux gardé de la NSA ; un général d’armée anciennement pilote d’hélicoptère et espion, et plusieurs membres de la DGSE ; des pirates américains, turcs, russes, israéliens et bien sûr français... On voit les plus grandes agences de renseignement et les meilleurs informaticiens se mobiliser. Car le cyberespace est un monde différent, où les alliés qui se comptent sur les doigts d’une main peuvent, en quelques frappes sur un clavier, se transformer en redoutables adversaires.</p><p>Une plongée inédite dans les entrailles d’une guerre mondiale, silencieuse, dangereuse, évidemment mortelle.</p></div>
+      <p class="signature">Grasset</p>
+    </section>
+
+    <section>
+      <h2>Les avis (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></strong>
+    <a class="where" href="../../emission/2024-12-14/?t=2431">La librairie de l&#39;éco · 14 décembre 2024</a>
+<details><summary>Citations</summary><blockquote>« Oui, évidemment on parle dans la tech, on parle beaucoup d&#39;intelligence artificielle, mais tiens, il y a aussi des des liens avec avec la cybersécurité et c&#39;est vrai que la cyber, ce sont des sujets tech et innovation, ce sont des sujets, les cyberattaques pour les entreprises, donc des sujets business. »</blockquote><blockquote>« Ce que je trouve intéressant, c&#39;est qu&#39;aujourd&#39;hui la cyber comme je l&#39;ai dit, elle est présente partout. »</blockquote><blockquote>« C&#39;est vraiment, allez-y, plongez-vous en plus, c&#39;est un livre qui est assez agréable à lire parce qu&#39;on n&#39;est pas obligé de partir de la page un et d&#39;aller à la page 270. »</blockquote></details>  </div>
+  <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/ecf97dc9-679b-4941-86c4-4f472c6aaf10/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=ecf97dc9-679b-4941-86c4-4f472c6aaf10&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2024-12-14T21%3A31%3A02&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+14+d%C3%A9cembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2431" data-end="2458" aria-label="Écouter cet avis">▶ 40:31</button>
+</div>
+      <p class="note">Avis et citations tirés d'une transcription automatique : l'émission fait foi.</p>
+    </section>
+
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">24,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,35 +72,6 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Présentation</h2>
-      <div class="description"><p>Berkeley, 1987, Clifford Stoll découvre une incroyable toile de hackers qui ont pénétré les systèmes informatiques de l’armée américaine. Iran, 2010, un ordinateur s’éteint, et le virus Stuxnet prend le contrôle à distance de dizaines de centrifugeuses et.. les détruit. France, 2012, une campagne de cyber espionnage chinois contamine les plus hauts lieux du pouvoir grâce à l’envoi de courriels presque parfaits. Quelques années plus tard, le logiciel Pegasus est découvert sur les portables sécurisés de nos plus grands dirigeants. La sécurité informatique était une arrière-pensée, ou un sujet de série d’anticipation : elle est aujourd’hui au cœur de notre réflexion politique, stratégique et militaire.</p><p>Dans ce récit brillant élaboré au plus près du terrain, Martin Untersinger nous révèle la grande histoire du cyber et ses petits secrets, et nous donne les clés pour comprendre les frontières du cyberespace, aussi floues que son cadre légal. Derrière les noms étonnants ou poétiques (NotPetya Turla, Wannacry, Medoc, FireEye, APT29, Dalia), des êtres d’exception, des légendes, des secrets… On croise ainsi un expert de parkour urbain et de pirates informatiques chinois ; une dame discrète arborant un collier de perles, cheffe du temple le mieux gardé de la NSA ; un général d’armée anciennement pilote d’hélicoptère et espion, et plusieurs membres de la DGSE ; des pirates américains, turcs, russes, israéliens et bien sûr français... On voit les plus grandes agences de renseignement et les meilleurs informaticiens se mobiliser. Car le cyberespace est un monde différent, où les alliés qui se comptent sur les doigts d’une main peuvent, en quelques frappes sur un clavier, se transformer en redoutables adversaires.</p><p>Une plongée inédite dans les entrailles d’une guerre mondiale, silencieuse, dangereuse, évidemment mortelle.</p></div>
-      <p class="signature">Grasset</p>
-    </section>
-
-<section><h2>Les critiques</h2>      <article class="review">
-        <span class="portrait initials" aria-hidden="true">FS</span>
-
-        <div>
-          <header>
-            <h3><a href="../../critique/frederic-simottel/">Frédéric Simottel</a></h3>
-          </header>
-<blockquote>« Oui, évidemment on parle dans la tech, on parle beaucoup d&#39;intelligence artificielle, mais tiens, il y a aussi des des liens avec avec la cybersécurité et c&#39;est vrai que la cyber, ce sont des sujets tech et innovation, ce sont des sujets, les cyberattaques pour les entreprises, donc des sujets business. »</blockquote><blockquote>« Ce que je trouve intéressant, c&#39;est qu&#39;aujourd&#39;hui la cyber comme je l&#39;ai dit, elle est présente partout. »</blockquote><blockquote>« C&#39;est vraiment, allez-y, plongez-vous en plus, c&#39;est un livre qui est assez agréable à lire parce qu&#39;on n&#39;est pas obligé de partir de la page un et d&#39;aller à la page 270. »</blockquote>          <p class="actions">
-            <button type="button" class="listen" data-audio="https://altice.simplecastaudio.com/549bc555-fa79-41ac-968f-5232f28c3c54/episodes/ecf97dc9-679b-4941-86c4-4f472c6aaf10/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=549bc555-fa79-41ac-968f-5232f28c3c54&amp;awEpisodeId=ecf97dc9-679b-4941-86c4-4f472c6aaf10&amp;category=Arts%2CBusiness%2CEducation&amp;episode_published_at=2024-12-14T21%3A31%3A02&amp;episode_title=La+librairie+de+l%E2%80%99%C3%A9co+%E2%80%93+Samedi+14+d%C3%A9cembre&amp;feed=L9Dw4Y6t&amp;network=291091218710&amp;podcast_title=La+librairie+de+l%27%C3%A9co" data-start="2431" data-end="2458">▶ Écouter cette critique</button>
-            <a href="../../emission/2024-12-14/?t=2431">Voir dans l'émission du 14 décembre 2024</a>
-          </p>
-        </div>
-      </article>
-<p class="note">Citations et avis tirés d'une transcription automatique : l'émission fait foi.</p></section>
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2024-12-14/?t=2458">La librairie de l&#39;éco du 14 décembre 2024, à 40:58</a>
-          <span>Critique</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <script src="../../static/player.js" defer></script>

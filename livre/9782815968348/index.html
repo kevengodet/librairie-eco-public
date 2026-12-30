@@ -16,11 +16,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="../../"><strong>Boîte à lire</strong></a>
+  <a class="brand" href="../../">Boîte <strong>à lire</strong></a>
+  <input type="checkbox" id="menu" class="menu-switch">
+  <label for="menu" class="menu-button" aria-label="Menu">☰</label>
   <nav aria-label="Navigation principale">
-    <a href="../../livres/">Livres</a>
     <a href="../../themes/">Thèmes</a>
     <a href="../../emissions/">Émissions</a>
+    <a href="../../livres/" aria-current="page">Livres</a>
     <a href="../../a-propos/">À propos</a>
   </nav>
 </header></div>
@@ -35,9 +37,26 @@
     </div>
   </div>
   <div class="record-body">
+    <p class="chips"><a href="../../theme/economie/">Économie</a></p>
     <h1>Sauver le monde pour le changer (et pas l’inverse)</h1>
     <p class="authors">Pierre-Étienne Franc</p>
-    <p class="note"><a href="../../theme/economie/">Économie</a></p>
+<p><a class="button" href="#buy">Acheter · 20,00 €</a></p>    <dl class="stats">
+      <div><dt>émission</dt><dd>1</dd></div>
+<div><dt>entretien avec l’auteur</dt><dd>1</dd></div>    </dl>
+
+
+
+    <section>
+      <h2>Entretiens et mentions (1)</h2>
+<div class="line">
+  <span></span>
+  <div>
+    <strong>La librairie de l&#39;éco</strong>
+    <span class="where">Auteur invité · 20 septembre 2025</span>
+  </div>
+<a class="button" href="../../emission/2025-09-20/?t=95">▶ 01:35</a></div>
+    </section>
+
     <section class="purchase" aria-labelledby="buy">
       <h2 id="buy">Acheter ce livre</h2>
 <p class="price">20,00 € <small class="info" tabindex="0" data-info="Prix public en France">TTC</small></p>      <ul>
@@ -46,23 +65,12 @@
       </ul>
     </section>
 
-
-
-    <section>
-      <h2>Dans les émissions</h2>
-      <ul class="segments">
-        <li>
-          <a href="../../emission/2025-09-20/?t=95">La librairie de l&#39;éco du 20 septembre 2025, à 01:35</a>
-          <span>Auteur invité</span>
-        </li>
-      </ul>
-    </section>
   </div>
 </article>
 <section>
   <h2 class="section-title">Livres <em>similaires</em></h2>
   <ul class="grid">
-<li class="card" data-search="sauver une histoire des secours durgence en france charles antoine wanecq presses de sciences po" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="review" data-year="2026">
+<li class="card">
   <a href="../../livre/9782724645804/">
     <span class="frame"><img class="cover" src="../../covers/9782724645804.webp" alt="Couverture de Sauver. Une histoire des secours d’urgence en France" loading="lazy">
 </span>
@@ -70,7 +78,7 @@
     <span class="card-author">Charles-Antoine Wanecq</span>
 <span class="card-price">26,00 €</span>  </a>
 </li>
-<li class="card" data-search="aion 1 marjorie lebrun stephane amarsy kevyn bek next mind" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2025">
+<li class="card">
   <a href="../../livre/9782959675911/">
     <span class="frame"><img class="cover" src="../../covers/9782959675911.webp" alt="Couverture de Aïon 1" loading="lazy">
 </span>
@@ -78,7 +86,7 @@
     <span class="card-author">Marjorie Lebrun, Stéphane Amarsy et Kevyn Bek</span>
 <span class="card-price">8,90 €</span>  </a>
 </li>
-<li class="card" data-search="sauver la democratie sociale guy groux gilbert cette richard robert calmann levy" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="interview" data-year="2026">
+<li class="card">
   <a href="../../livre/9782702195314/">
     <span class="frame"><img class="cover" src="../../covers/9782702195314.webp" alt="Couverture de Sauver la démocratie sociale" loading="lazy">
 </span>
@@ -86,7 +94,7 @@
     <span class="card-author">Guy Groux, Gilbert Cette et Richard Robert</span>
 <span class="card-price">19,50 €</span>  </a>
 </li>
-<li class="card" data-search="game changer frank rosenthal kawa" data-theme="Économie" data-show="la-librairie-de-l-eco" data-kind="mention" data-year="2025">
+<li class="card">
   <a href="../../livre/9782367782966/">
     <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span>Game Changer</span></span>
 </span>
