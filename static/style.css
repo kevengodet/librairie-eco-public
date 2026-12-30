@@ -167,3 +167,9 @@ button.lien:hover { background: none; color: var(--ink); }
 }
 .chapters .subchapters { max-height: none; overflow: visible; }
 .subchapters button { font-size: .82rem; color: var(--soft); padding-block: .25rem; border-top: 0; padding-left: 1.75rem; }
+
+.facets { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .75rem; }
+.facets label { display: flex; flex-direction: column; gap: .25rem; font-size: .85rem; }
+.facets select { font: inherit; padding: .35rem; max-width: 100%; }
+.index { list-style: none; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.index span { font-size: .85rem; opacity: .7; }
