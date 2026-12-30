@@ -12,8 +12,8 @@
 <url><loc>https://librairie.keven.fr/theme/philosophie/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/arts/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/ecologie/</loc></url>
-<url><loc>https://librairie.keven.fr/theme/geopolitique/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/sciences/</loc></url>
+<url><loc>https://librairie.keven.fr/theme/geopolitique/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/psychologie/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/jeunesse/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/autre/</loc></url>
@@ -337,6 +337,11 @@
 <url><loc>https://librairie.keven.fr/livre/9782073045430/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791032928790/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/alcools-poemes-1898-1913/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782818504826/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782707313638/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782494384194/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782081279995/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782322076581/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782227110144/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782130348672/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782298129489/</loc></url>
@@ -409,6 +414,7 @@
 <url><loc>https://librairie.keven.fr/livre/9782959269448/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782738133878/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782226513779/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9791040807087/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782221289853/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782021584233/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782348040467/</loc></url>
@@ -421,6 +427,11 @@
 <url><loc>https://librairie.keven.fr/livre/9781035415779/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782724646108/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782221286616/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782234086494/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782707177711/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782749963129/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782348094989/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782877043052/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/histoire-de-champion-70-ans-de-football-stephanois/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782080461902/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782386291234/</loc></url>
@@ -565,7 +576,6 @@
 <url><loc>https://librairie.keven.fr/livre/9782415007249/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782415015282/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782271153395/</loc></url>
-<url><loc>https://librairie.keven.fr/livre/9782234086494/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782278113750/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782807364424/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791021068131/</loc></url>
@@ -1094,6 +1104,7 @@
 <url><loc>https://librairie.keven.fr/emission/la-fabrique-des-livres-2026-12-04-b0ba37bcaa/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-ce67bb5c31/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-c1f125385f/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-749c96171f/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-3c1499abf0/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-2ce5963a28/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-1a7bc8023d/</loc></url>
@@ -1116,10 +1127,18 @@
 <url><loc>https://librairie.keven.fr/emission/paroles-d-histoire-2026-11-30-1aa399414a/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-auteur-2026-11-30-4b4f24df83/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/le-collimateur-2026-11-29-e4e0f22fb9/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/librairie-les-volcans-2026-11-28-f41a571ff0/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-les-volcans-2026-11-28-dfd8fce4f4/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-11-28-e4c7cdb7ba/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/a-plus-d-un-titre-2026-11-28-0e2483ba88/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/2026-11-28/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/sismique-2026-11-27-a1cafd7380/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/le-collimateur-2026-11-27-ef730f4a05/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/la-fabrique-des-livres-2026-11-27-435b2de017/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/storiavoce-2026-11-26-cb03b929f6/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/ou-va-la-vie-2026-11-26-4e4a7097d5/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-11-26-86d27ad898/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-11-26-a63ec323f1/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/a-plus-d-un-titre-2026-11-21-c4081c0a70/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/la-fabrique-des-livres-2026-11-20-e3a0cceae9/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/la-fabrique-des-livres-2026-11-17-1502a70178/</loc></url>
