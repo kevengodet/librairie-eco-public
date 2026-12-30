@@ -30,6 +30,7 @@ main section { margin-top: 2.5rem; }
 .banner { border-bottom: 1px solid var(--line); }
 .header { display: flex; flex-wrap: wrap; gap: .25rem 2rem; align-items: center; justify-content: space-between; padding-block: 1.1rem; }
 .brand { font: 400 1.15rem var(--headings); text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
+.brand img { width: 1.7em; height: 1.7em; margin-right: .35em; vertical-align: -.55em; }
 .brand strong { color: var(--accent); }
 .header nav { display: flex; gap: 2rem; text-transform: uppercase; font-size: .82rem; font-weight: 600; letter-spacing: .08em; }
 .header nav a { padding-block: .4rem; text-decoration: none; }
