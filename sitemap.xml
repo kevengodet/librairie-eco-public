@@ -8,10 +8,10 @@
 <url><loc>https://librairie.keven.fr/theme/histoire/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/societe/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/politique/</loc></url>
+<url><loc>https://librairie.keven.fr/theme/religion/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/philosophie/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/arts/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/geopolitique/</loc></url>
-<url><loc>https://librairie.keven.fr/theme/religion/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/sciences/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/ecologie/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/psychologie/</loc></url>
@@ -331,6 +331,8 @@
 <url><loc>https://librairie.keven.fr/livre/9782364807457/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782017351931/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782080185631/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782340010345/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073061195/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782262097691/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782130891048/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782218938023/</loc></url>
@@ -366,8 +368,14 @@
 <url><loc>https://librairie.keven.fr/livre/9782724646108/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782221286616/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782234086494/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782490991037/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782824913230/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782080171559/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782707177711/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782749963129/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782262114138/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9791021068797/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782220099873/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782348094989/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782877043052/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782850352485/</loc></url>
@@ -954,7 +962,6 @@
 <url><loc>https://librairie.keven.fr/livre/9791032931516/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782702166482/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791032933985/</loc></url>
-<url><loc>https://librairie.keven.fr/livre/9782073061195/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782415010591/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9780525561965/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782070148417/</loc></url>
@@ -1216,6 +1223,7 @@
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-1a10248aa8/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/caen-lit-on-2026-12-04-8e49a33771/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/au-bonheur-des-livres-2026-12-04-717c49799e/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/youpi-2026-12-03-652d236773/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-12-03-7f261a1511/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/ou-va-la-vie-2026-12-03-dd067a9d8f/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-12-03-799bee6546/</loc></url>
@@ -1236,8 +1244,11 @@
 <url><loc>https://librairie.keven.fr/emission/a-plus-d-un-titre-2026-11-28-0e2483ba88/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/2026-11-28/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/sismique-2026-11-27-a1cafd7380/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/paroles-d-auteur-2026-11-27-a4b5bbf7df/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-11-27-b442684d43/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/le-collimateur-2026-11-27-ef730f4a05/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/la-fabrique-des-livres-2026-11-27-435b2de017/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/l-esprit-des-lettres-2026-11-27-91cdb464ee/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-11-26-cb03b929f6/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/ou-va-la-vie-2026-11-26-4e4a7097d5/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-11-26-86d27ad898/</loc></url>
