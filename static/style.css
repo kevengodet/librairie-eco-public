@@ -168,6 +168,7 @@ button.lien:hover { background: none; color: var(--ink); }
 .opinion-like .body { fill: #b9dfa8; }
 .card .opinion { margin-top: .35rem; }
 .card .opinion svg { width: .8rem; height: .8rem; }
+.record .opinion svg { width: 2rem; height: 2rem; } /* book page: twice the usual size */
 .short-review { display: flex; align-items: center; gap: .6rem; margin: .35rem 0 0; }
 .info { position: relative; cursor: help; text-decoration: underline dotted; }
 .info:hover::after, .info:focus::after { content: attr(data-info); position: absolute; left: 0; bottom: 130%; white-space: nowrap; background: var(--night); color: #fff; font-size: .8rem; padding: .3rem .6rem; border-radius: 4px; }
