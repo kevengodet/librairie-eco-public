@@ -49,7 +49,7 @@ function card(book) {
     frame.append(standIn(book));
   }
   link.append(frame, element("span", "card-title", book.title), element("span", "card-author", book.authors));
-  if (book.show.length > 1) link.append(element("span", "card-price", `${book.show.length} émissions`));
+  if (book.show.length > 1) link.append(element("span", "card-price", `${book.show.length} sources`));
   else if (book.price) link.append(element("span", "card-price", book.price));
   if (book.likes) {
     const likes = element("span", "card-likes");
