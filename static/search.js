@@ -20,6 +20,20 @@ function element(tag, className, text) {
   return node;
 }
 
+// The same stand-in as the cover macro of blocks.html.
+function standIn(book) {
+  const [name, ...rest] = book.title.split(" : ");
+  const size = name.length > 60 ? " long" : name.length > 22 ? " medium" : "";
+  const face = element("span", "face");
+  face.append(element("span", `face-title${size}`, name));
+  if (rest.length) face.append(element("span", "face-sub", rest.join(" : ")));
+  face.append(element("span", "face-author", book.authors));
+  const cover = element("span", "cover cover-empty");
+  cover.setAttribute("aria-hidden", "true");
+  cover.append(face);
+  return cover;
+}
+
 function card(book) {
   const item = element("li", "card");
   const link = element("a");
@@ -32,8 +46,7 @@ function card(book) {
     image.loading = "lazy";
     frame.append(image);
   } else {
-    const empty = element("span", "cover cover-empty", book.title);
-    frame.append(empty);
+    frame.append(standIn(book));
   }
   link.append(frame, element("span", "card-title", book.title), element("span", "card-author", book.authors));
   if (book.show.length > 1) link.append(element("span", "card-price", `${book.show.length} émissions`));
