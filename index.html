@@ -15,9 +15,13 @@
 <body>
 <a class="skip-link" href="#content">Aller au contenu</a>
 <div class="banner"><header class="header">
-  <a class="brand" href="./"><img src="./static/icon.svg" alt="" width="32" height="32">Boîte <strong>à lire</strong></a>
+  <a class="brand" href="./"><img src="./static/icon.svg" alt="" width="32" height="32"><span>Boîte <strong>à lire</strong><small>Les livres dont on parle</small></span></a>
   <input type="checkbox" id="menu" class="menu-switch">
   <label for="menu" class="menu-button" aria-label="Menu">☰</label>
+  <form class="header-search" action="./livres/" role="search">
+    <input name="q" type="search" placeholder="Livre, auteur, éditeur" aria-label="Chercher un livre, un auteur ou un éditeur">
+    <button aria-label="Chercher"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+  </form>
   <nav aria-label="Navigation principale">
     <a href="./themes/">Thèmes</a>
     <a href="./emissions/">Émissions</a>
@@ -26,78 +30,8 @@
   </nav>
 </header></div>
 <main id="content">
-<section class="hero">
-  <p class="kicker">29 émissions et podcasts</p>
-  <h1>Qu’est-ce qu’on lit ?</h1>
-  <form class="search" action="livres/" role="search">
-    <div><input name="q" type="search" placeholder="Livre, auteur, éditeur" aria-label="Chercher un livre, un auteur ou un éditeur"><button>Chercher</button></div>
-  </form>
-</section>
-<section>
-  <h2 class="section-title">Par <em>thème</em></h2>
-  <ul class="themes">
-  <li><a href="./theme/economie/">
-    <strong>Économie</strong>
-    <span>547 livres · 9 émissions</span>
-  </a></li>
-  <li><a href="./theme/litterature/">
-    <strong>Littérature</strong>
-    <span>249 livres · 24 émissions</span>
-  </a></li>
-  <li><a href="./theme/histoire/">
-    <strong>Histoire</strong>
-    <span>205 livres · 16 émissions</span>
-  </a></li>
-  <li><a href="./theme/societe/">
-    <strong>Société</strong>
-    <span>73 livres · 15 émissions</span>
-  </a></li>
-  <li><a href="./theme/politique/">
-    <strong>Politique</strong>
-    <span>30 livres · 12 émissions</span>
-  </a></li>
-  <li><a href="./theme/philosophie/">
-    <strong>Philosophie</strong>
-    <span>29 livres · 9 émissions</span>
-  </a></li>
-  <li><a href="./theme/religion/">
-    <strong>Religion</strong>
-    <span>27 livres · 8 émissions</span>
-  </a></li>
-  <li><a href="./theme/sciences/">
-    <strong>Sciences</strong>
-    <span>21 livres · 7 émissions</span>
-  </a></li>
-  <li><a href="./theme/geopolitique/">
-    <strong>Géopolitique</strong>
-    <span>21 livres · 6 émissions</span>
-  </a></li>
-  <li><a href="./theme/arts/">
-    <strong>Arts</strong>
-    <span>17 livres · 8 émissions</span>
-  </a></li>
-  <li><a href="./theme/psychologie/">
-    <strong>Psychologie</strong>
-    <span>15 livres · 10 émissions</span>
-  </a></li>
-  <li><a href="./theme/ecologie/">
-    <strong>Écologie</strong>
-    <span>12 livres · 5 émissions</span>
-  </a></li>
-  <li><a href="./theme/jeunesse/">
-    <strong>Jeunesse</strong>
-    <span>7 livres · 5 émissions</span>
-  </a></li>
-  <li><a href="./theme/autre/">
-    <strong>Autre</strong>
-    <span>21 livres · 10 émissions</span>
-  </a></li>
-</ul>
-
-</section>
-<section>
-  <h2 class="section-title">Les plus repris <em>ce mois-ci</em></h2>
-  <ul class="grid"><li class="card">
+<h1 class="section-title">Les plus repris <em>ce mois-ci</em></h1>
+<ul class="grid"><li class="card">
   <a href="./livre/9782707358691/">
     <span class="frame"><span class="cover cover-empty" aria-hidden="true"><span class="face">
 <span class="face-title">Le Monde de Lubartów</span>
@@ -233,8 +167,7 @@
   </a>
 </li>
 </ul>
-  <p class="center"><a class="button second" href="emissions/">Voir les 29 émissions</a></p>
-</section>
+<p class="center"><a class="button second" href="emissions/">Voir les 29 émissions</a></p>
 </main>
 <footer class="bottom"><div class="footer">
   <p>Site indépendant, sans lien avec les émissions citées. Les textes de présentation et les couvertures appartiennent à leurs éditeurs. <a href="./a-propos/">En savoir plus</a></p>
