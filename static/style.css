@@ -43,6 +43,8 @@ main section { margin-top: 2.5rem; }
 .header-search svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 .bottom { background: var(--night); color: #b9b8bf; font-size: .9rem; }
 .bottom a { color: #fff; }
+.badge { display: inline-block; }
+.badge img { display: block; }
 .footer { padding-block: 1.75rem 2.5rem; }
 .note, .date { color: var(--soft); font-size: .92rem; }
 .center { text-align: center; margin-top: 2rem; }
