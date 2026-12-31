@@ -27,6 +27,7 @@
 <url><loc>https://librairie.keven.fr/show/cyril-chevrot/</loc></url>
 <url><loc>https://librairie.keven.fr/show/des-gens-qui-lisent/</loc></url>
 <url><loc>https://librairie.keven.fr/show/grand-prix-de-litterature-policiere/</loc></url>
+<url><loc>https://librairie.keven.fr/show/grand-prix-des-lectrices-de-elle-policier/</loc></url>
 <url><loc>https://librairie.keven.fr/show/grand-prix-des-rendez-vous-de-l-histoire/</loc></url>
 <url><loc>https://librairie.keven.fr/show/l-amour-des-livres/</loc></url>
 <url><loc>https://librairie.keven.fr/show/l-echo-des-libraires/</loc></url>
@@ -40,6 +41,7 @@
 <url><loc>https://librairie.keven.fr/show/librairie-les-volcans/</loc></url>
 <url><loc>https://librairie.keven.fr/show/librairie-mollat/</loc></url>
 <url><loc>https://librairie.keven.fr/show/linuxfr-notes-de-lecture/</loc></url>
+<url><loc>https://librairie.keven.fr/show/nyctalopes/</loc></url>
 <url><loc>https://librairie.keven.fr/show/les-podcasts-d-ombres-blanches/</loc></url>
 <url><loc>https://librairie.keven.fr/show/ou-va-la-vie/</loc></url>
 <url><loc>https://librairie.keven.fr/show/paroles-d-auteur/</loc></url>
@@ -47,6 +49,7 @@
 <url><loc>https://librairie.keven.fr/show/paroles-de-libraires/</loc></url>
 <url><loc>https://librairie.keven.fr/show/penser-les-luttes/</loc></url>
 <url><loc>https://librairie.keven.fr/show/podcast-science/</loc></url>
+<url><loc>https://librairie.keven.fr/show/pol-art-noir/</loc></url>
 <url><loc>https://librairie.keven.fr/show/prix-aujourd-hui/</loc></url>
 <url><loc>https://librairie.keven.fr/show/prix-du-livre-d-economie/</loc></url>
 <url><loc>https://librairie.keven.fr/show/prix-du-livre-politique/</loc></url>
@@ -64,6 +67,7 @@
 <url><loc>https://librairie.keven.fr/show/sismique/</loc></url>
 <url><loc>https://librairie.keven.fr/show/le-chef-d-oeuvre-inconnu/</loc></url>
 <url><loc>https://librairie.keven.fr/show/storiavoce/</loc></url>
+<url><loc>https://librairie.keven.fr/show/trophee-813-roman-francophone/</loc></url>
 <url><loc>https://librairie.keven.fr/show/youpi/</loc></url>
 <url><loc>https://librairie.keven.fr/a-propos/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782213736464/</loc></url>
@@ -242,6 +246,8 @@
 <url><loc>https://librairie.keven.fr/livre/9782130886068/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782732440163/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782262105068/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073088017/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073107152/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782021599527/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782749288680/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782365981750/</loc></url>
@@ -257,6 +263,7 @@
 <url><loc>https://librairie.keven.fr/livre/9782406193999/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782271153425/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782830918182/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782226489395/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782080456861/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782378562830/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782505017936/</loc></url>
@@ -277,6 +284,7 @@
 <url><loc>https://librairie.keven.fr/livre/9791020923691/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791035100803/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782818066935/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073172105/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782875574879/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791039903240/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782749186436/</loc></url>
@@ -361,8 +369,11 @@
 <url><loc>https://librairie.keven.fr/livre/9791035111168/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782080289452/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782959269448/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782021632828/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782715805781/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782738133878/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782226513779/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782207184790/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791040807087/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782221289853/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782021584233/</loc></url>
@@ -1317,6 +1328,7 @@
 <url><loc>https://librairie.keven.fr/livre/9782952192033/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9788410490239/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782743626464/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782021576986/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782382461983/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782080470751/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782743672003/</loc></url>
@@ -1336,6 +1348,18 @@
 <url><loc>https://librairie.keven.fr/livre/9782226489760/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782226504685/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782072973789/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782226508157/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782812628245/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782226259783/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782702452486/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782743669188/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073074928/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782021488135/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782383992691/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073000668/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782702452868/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073148698/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782073077981/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782021600162/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782021472110/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782358723053/</loc></url>
@@ -1539,6 +1563,8 @@
 <url><loc>https://librairie.keven.fr/livre/9782081421226/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782348091438/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782360933334/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782253250180/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782815971294/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782221267660/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782382461136/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782383991366/</loc></url>
@@ -1546,10 +1572,11 @@
 <url><loc>https://librairie.keven.fr/livre/9782715266957/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782246852407/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782213727813/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782404080918/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782262101565/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782246841067/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782070126057/</loc></url>
-<url><loc>https://librairie.keven.fr/livre/9782021576986/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782283039304/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782330226794/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782415009953/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782376924876/</loc></url>
@@ -1708,6 +1735,7 @@
 <url><loc>https://librairie.keven.fr/livre/9782070442911/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782743621926/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782743621674/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782864246312/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782213615783/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782743617929/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782757824566/</loc></url>
@@ -1819,6 +1847,7 @@
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-12-14-672ad959da/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/le-collimateur-2026-12-13-7119e4f8a6/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-histoire-2026-12-12-085af8d1f8/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/nyctalopes-2026-12-12-3469fd66c4/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-12-12-71a5f2213b/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-12-12-13284ff1cb/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/a-plus-d-un-titre-2026-12-12-d0eb28d6b2/</loc></url>
@@ -1827,6 +1856,7 @@
 <url><loc>https://librairie.keven.fr/emission/au-bonheur-des-livres-2026-12-11-d12ace9ab6/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-12-10-f3e37f835e/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/ou-va-la-vie-2026-12-10-dc76f1fb55/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/nyctalopes-2026-12-10-b8a40fd272/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-12-10-d8c58fa784/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/youpi-2026-12-09-2ae64a7033/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/sismique-2026-12-09-1bead6136a/</loc></url>
@@ -1838,11 +1868,13 @@
 <url><loc>https://librairie.keven.fr/emission/youpi-2026-12-07-7b6aa70493/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-12-07-7801d12f21/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-histoire-2026-12-07-f66a0e1b68/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/nyctalopes-2026-12-06-9d70794909/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-06-4ccd610332/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/youpi-2026-12-05-5c6ae0bb25/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/l-amour-des-livres-2026-12-05-0a7d35a962/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/a-plus-d-un-titre-2026-12-05-362b3051bc/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/2026-12-05/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/nyctalopes-2026-12-04-2ef204c46b/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-12-04-a73dfbe0a9/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/la-fabrique-des-livres-2026-12-04-b0ba37bcaa/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-12-04-ce67bb5c31/</loc></url>
@@ -1868,7 +1900,9 @@
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-11-30-540ad64af0/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-histoire-2026-11-30-1aa399414a/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-auteur-2026-11-30-4b4f24df83/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/nyctalopes-2026-11-30-715a3f71f4/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/le-collimateur-2026-11-29-e4e0f22fb9/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/nyctalopes-2026-11-28-c775eabcbf/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-les-volcans-2026-11-28-f41a571ff0/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-les-volcans-2026-11-28-dfd8fce4f4/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-11-28-e4c7cdb7ba/</loc></url>
