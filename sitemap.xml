@@ -10,8 +10,8 @@
 <url><loc>https://librairie.keven.fr/theme/societe/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/philosophie/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/politique/</loc></url>
-<url><loc>https://librairie.keven.fr/theme/arts/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/religion/</loc></url>
+<url><loc>https://librairie.keven.fr/theme/arts/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/geopolitique/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/sciences/</loc></url>
 <url><loc>https://librairie.keven.fr/theme/psychologie/</loc></url>
@@ -914,6 +914,8 @@
 <url><loc>https://librairie.keven.fr/livre/9782213716787/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791041415540/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782080495709/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782385641047/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782714470911/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782226136800/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782707190611/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782251457369/</loc></url>
@@ -1318,6 +1320,7 @@
 <url><loc>https://librairie.keven.fr/livre/9782227503625/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782130365709/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782493575517/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782271159670/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782367951645/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791093572635/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782070530793/</loc></url>
@@ -1333,6 +1336,12 @@
 <url><loc>https://librairie.keven.fr/livre/9791021067295/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782415011499/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782917138236/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782364052697/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782749956558/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782021576887/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782283043370/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782757811627/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782080472762/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791031206622/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782743669164/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782073123275/</loc></url>
@@ -1396,6 +1405,7 @@
 <url><loc>https://librairie.keven.fr/livre/9782262097561/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782207183045/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782130864349/</loc></url>
+<url><loc>https://librairie.keven.fr/livre/9782262110925/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782221280027/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9791032937167/</loc></url>
 <url><loc>https://librairie.keven.fr/livre/9782330218911/</loc></url>
@@ -3050,6 +3060,7 @@
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-09-15-dbfd632eb5/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-09-15-a5fd5bfa81/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-09-14-b1c6e60d12/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/sismique-2026-09-14-53a95f6b3c/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-histoire-2026-09-14-e2ad471e56/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/paroles-d-auteur-2026-09-14-1ae8476676/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-09-14-bf83598a8a/</loc></url>
@@ -3314,6 +3325,7 @@
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-05-17-90ec8e3eed/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/cyril-chevrot-2026-05-17-8d0c3b618b/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-05-16-e621d88c4c/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/2026-05-16/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/les-podcasts-d-ombres-blanches-2026-05-15-4ca664c574/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/au-bonheur-des-livres-2026-05-15-216cd2918f/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/storiavoce-2026-05-14-74b499eeca/</loc></url>
@@ -3356,6 +3368,7 @@
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-04-29-d5b4799782/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-04-29-4d5763a316/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/librairie-mollat-2026-04-29-053a088a05/</loc></url>
+<url><loc>https://librairie.keven.fr/emission/le-collimateur-2026-04-28-16879b3fcc/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/2026-04-25/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/2026-04-18/</loc></url>
 <url><loc>https://librairie.keven.fr/emission/2026-04-11/</loc></url>
